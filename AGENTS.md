@@ -68,7 +68,38 @@ on some clusters. It is honest output, but it reads as a bug to anyone who does
 not know Codeforces tags. Filtering `*`-prefixed tags out of the topic choice
 would be a one-line improvement — again, only if you have time.
 
-## P3 — dashboard, one real defect
+## P3 — the drill-down fix is merged but still does not work
+
+`62afbb4` is merged into main. The delegation approach is right and the tag
+matching is right — a synthetic click on a bar selects exactly the correct tag
+and renders its three submission links. **But a real mouse click still does
+nothing**, so the demo is unchanged.
+
+Root cause, captured from a document-level listener during a real click:
+
+```
+event.target = <svg class="recharts-surface">   // not the bar, dm = null
+```
+
+Recharts replaces the bar node when the hover fill changes, so mousedown and
+mouseup land on different elements and the browser reports their **common
+ancestor** — the svg — as the click target. `closest("[data-mistake]")` then
+returns null. This is also why `onClick` on `<Bar>` never fired, and why only
+chart-level handlers ever did.
+
+`click` is the wrong event. `pointerdown` fires before the node is swapped, so
+its target is the bar itself. Keep everything else:
+
+```tsx
+onPointerDownCapture={(event) => toggleBar(event.target)}
+```
+
+Verify with a **real** click, not a dispatched one: click the top bar, confirm
+the heading below matches the top bar's label, then click a middle bar and
+confirm it changes. A synthetic `dispatchEvent` passes today and still leaves
+the demo broken.
+
+## Earlier notes on this defect (kept for context)
 
 **The Mistakes-panel drill-down does not work.** Your Gate 3 report lists it as
 passing; it does not pass on the merged tree. This matters more than its size:
