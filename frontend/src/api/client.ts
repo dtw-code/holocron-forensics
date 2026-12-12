@@ -9,23 +9,28 @@ export const samples = Object.fromEntries(
   keys.map((k) => [k, { data: fixtures[k], stale: true }]),
 ) as Dashboard;
 
+export class AnalysisError extends Error {}
+
 async function request(path: string, options?: RequestInit) {
+  const ingest = path === "ingest";
   const response = await fetch(base + "/api/" + path, {
-    signal: AbortSignal.timeout(15000),
+    signal: AbortSignal.timeout(ingest ? 90_000 : 15_000),
     ...options,
   });
+  if (response.status === 404) {
+    throw new AnalysisError(ingest ? "Handle not found" : "Not ingested");
+  }
   if (!response.ok) throw Error(String(response.status));
   return response;
 }
 
 export async function analyse(handle: string): Promise<Dashboard> {
   if (import.meta.env.VITE_USE_FIXTURES === "1") return samples;
-  // Cached endpoints may still work if ingest is unavailable.
   await request("ingest", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ handle }),
-  }).catch(() => null);
+  });
   const results = await Promise.allSettled(
     keys.map(async (k) => {
       const data = await (
@@ -41,6 +46,14 @@ export async function analyse(handle: string): Promise<Dashboard> {
       return { data, stale: false };
     }),
   );
+  for (const result of results) {
+    if (
+      result.status === "rejected" &&
+      result.reason instanceof AnalysisError
+    ) {
+      throw result.reason;
+    }
+  }
   return Object.fromEntries(
     results.map((result, i) => [
       keys[i],

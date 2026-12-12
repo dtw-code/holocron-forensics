@@ -2,7 +2,7 @@ import { Report } from "./lib/Report";
 import { Recurring, Contests, Difficulty, Pressure } from "./lib/Analysis";
 import { Overview, Mistakes } from "./lib/Profile";
 import { Component, ReactNode, useState } from "react";
-import { analyse, samples } from "./api/client";
+import { analyse, AnalysisError, samples } from "./api/client";
 import type { Dashboard } from "./api/types";
 const tabs = {
   profile: "Overview",
@@ -40,6 +40,10 @@ export default function App() {
   const [d, setData] = useState(samples);
   const [tab, select] = useState<Tab>("profile");
   const [loading, setLoading] = useState(false);
+  const [failure, setFailure] = useState<{
+    handle: string;
+    title: string;
+  } | null>(null);
   const p = d.profile.data;
   const [handle, setHandle] = useState(p.handle);
   return (
@@ -65,8 +69,17 @@ export default function App() {
               e.preventDefault();
               if (!handle.trim() || loading) return;
               setLoading(true);
+              setFailure(null);
               try {
                 setData(await analyse(handle.trim()));
+              } catch (error) {
+                setFailure({
+                  handle: handle.trim(),
+                  title:
+                    error instanceof AnalysisError
+                      ? error.message
+                      : "Not ingested",
+                });
               } finally {
                 setLoading(false);
               }
@@ -83,13 +96,15 @@ export default function App() {
               Analyse →
             </button>
           </form>
-          <div className="flex items-center gap-3">
-            <b>{p.handle}</b>
-            <code>
-              {p.rating ?? "—"} · max {p.maxRating ?? "—"}
-            </code>
-            {d.profile.stale && <small>sample data</small>}
-          </div>
+          {!loading && !failure && (
+            <div className="flex items-center gap-3">
+              <b>{p.handle}</b>
+              <code>
+                {p.rating ?? "—"} · max {p.maxRating ?? "—"}
+              </code>
+              {d.profile.stale && <small>sample data</small>}
+            </div>
+          )}
         </div>
       </header>
       <main className="wrap">
@@ -101,10 +116,23 @@ export default function App() {
           ))}
         </nav>
         {loading ? (
-          <div role="status" aria-label="Analysing" className="animate-pulse">
+          <div role="status" className="animate-pulse">
+            <p className="mb-4">
+              Analysing submissions… First-time handles can take up to 90
+              seconds to import.
+            </p>
             <section className="h-32" />
             <section className="h-80" />
           </div>
+        ) : failure ? (
+          <section role="alert">
+            <h1>{failure.title}</h1>
+            <p className="break-words">
+              {failure.title === "Handle not found"
+                ? `Check the spelling of “${failure.handle}” and try again.`
+                : `Couldn’t load submissions for “${failure.handle}”. Please try again.`}
+            </p>
+          </section>
         ) : (
           <>
             <div className="flex items-center flex-wrap gap-4 mb-6">
