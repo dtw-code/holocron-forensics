@@ -23,7 +23,11 @@ cd frontend; npm install; npm run dev
 ```
 
 Backend on <http://localhost:8000> (API explorer at `/docs`), frontend on
-<http://localhost:5173>. On macOS or Linux use `python -m venv .venv &&
+<http://localhost:5173>. If the dashboard comes up blank with
+`Invalid hook call` or `Cannot read properties of null (reading 'useRef')` in
+the console, Vite is serving two React copies from a stale dep cache: stop the
+dev server, delete `frontend/node_modules/.vite`, and start it with
+`npm run dev -- --force`. On macOS or Linux use `python -m venv .venv &&
 source .venv/bin/activate && pip install -r requirements.txt`, or `make api` /
 `make web`.
 
