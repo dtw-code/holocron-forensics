@@ -1,3 +1,4 @@
+import { Overview, Mistakes } from "./lib/Profile";
 import { Component, ReactNode, useState } from "react";
 import { analyse, samples } from "./api/client";
 import type { Dashboard } from "./api/types";
@@ -24,6 +25,8 @@ class PanelBoundary extends Component<
   }
 }
 function panel(tab: Tab, d: Dashboard) {
+  if (tab === "profile") return <Overview p={d.profile.data} />;
+  if (tab === "mistakes") return <Mistakes m={d.mistakes.data} />;
   return null;
 }
 export default function App() {

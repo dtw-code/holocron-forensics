@@ -91,3 +91,22 @@ th {
 main {
   padding-bottom: 40px;
 }
+table {
+  width: 100%;
+  text-align: left;
+  white-space: nowrap;
+}
+td,
+th {
+  padding: 14px 12px;
+  border-bottom: 1px solid #283648;
+}
+th {
+  font-weight: 500;
+}
+a {
+  font-family: monospace;
+}
+a:hover {
+  text-decoration: underline;
+}
