@@ -119,13 +119,27 @@ export function Mistakes({ m }: { m: Responses["mistakes"] }) {
     .map((x) => ({ ...x, label: MISTAKE_LABELS.get(x.tag) ?? x.label }));
   const [tag, set] = useState("");
   const selected = rows.find((x) => x.tag === tag);
+  // Use the rendered bar's tag, independent of scroll and tooltip coordinates.
+  function toggleBar(target: EventTarget) {
+    if (!(target instanceof Element)) return;
+    const hit = target.closest("[data-mistake]")?.getAttribute("data-mistake");
+    if (hit) set((current) => (current === hit ? "" : hit));
+  }
   return (
     <>
       <section className="overflow-auto">
         <h2>Mistakes by count</h2>
         <p>Select a bar to inspect submissions below.</p>
         {rows.length ? (
-          <div style={{ minWidth: 530 }}>
+          <div
+            style={{ minWidth: 530 }}
+            onClickCapture={(event) => toggleBar(event.target)}
+            onKeyDownCapture={(event) => {
+              if (event.key !== "Enter" && event.key !== " ") return;
+              event.preventDefault();
+              if (!event.repeat) toggleBar(event.target);
+            }}
+          >
             <ResponsiveContainer width="100%" height={rows.length * 36 + 40}>
               <BarChart layout="vertical" data={rows} margin={{ right: 38 }}>
                 <XAxis type="number" {...axis} allowDecimals={false} />
@@ -141,13 +155,16 @@ export function Mistakes({ m }: { m: Responses["mistakes"] }) {
                   barSize={17}
                   radius={[0, 4, 4, 0]}
                   cursor="pointer"
-                  onClick={(_, i) =>
-                    set(rows[i].tag === tag ? "" : rows[i].tag)
-                  }
+                  isAnimationActive={false}
                 >
                   {rows.map((x, i) => (
                     <Cell
                       key={x.tag}
+                      data-mistake={x.tag}
+                      role="button"
+                      tabIndex={0}
+                      aria-label={x.label}
+                      aria-expanded={x.tag === tag}
                       fill={
                         x.tag === tag
                           ? colors[1]
