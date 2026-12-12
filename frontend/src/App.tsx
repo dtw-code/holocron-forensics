@@ -1,3 +1,4 @@
+import { Recurring, Contests, Difficulty, Pressure } from "./lib/Analysis";
 import { Overview, Mistakes } from "./lib/Profile";
 import { Component, ReactNode, useState } from "react";
 import { analyse, samples } from "./api/client";
@@ -27,6 +28,10 @@ class PanelBoundary extends Component<
 function panel(tab: Tab, d: Dashboard) {
   if (tab === "profile") return <Overview p={d.profile.data} />;
   if (tab === "mistakes") return <Mistakes m={d.mistakes.data} />;
+  if (tab === "recurring") return <Recurring r={d.recurring.data} />;
+  if (tab === "contests") return <Contests c={d.contests.data} />;
+  if (tab === "difficulty") return <Difficulty d={d.difficulty.data} />;
+  if (tab === "timepressure") return <Pressure d={d} />;
   return null;
 }
 export default function App() {
