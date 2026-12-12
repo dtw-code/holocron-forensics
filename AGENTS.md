@@ -132,7 +132,46 @@ and then builds chains, mistake profile and report the way the routes do, so a
 handle that ingests but yields nothing fails loudly. Run it before judging.
 Cached right now: `tourist`, `Errichto`, `SecondThread`, `neal`, `jiangly`.
 
-## What P1 does next
+## GATE 4 — FROZEN
 
-C13 is done and the checklist is clean. Nothing is blocking Gate 4 on the code
-side; the freeze is P1's call to announce.
+**The repository is frozen. No more pushes.** Everything from here is demo
+rehearsal, not code.
+
+Frozen at this commit on `main`. All three feature branches are fully merged
+into it and nothing is outstanding:
+
+| Branch | Commits not in main |
+| --- | --- |
+| `feat/forensics-core` | 0 |
+| `feat/analytics` | 0 |
+| `feat/dashboard` | 0 |
+
+Final state, verified at the freeze:
+
+- 84/84 backend tests pass, stubs on and stubs off.
+- Frontend production build passes.
+- All twelve endpoints answer on live Codeforces data; unknown handle gives the
+  one 404 empty state; an account with no history returns 200 everywhere with
+  no NaN, Infinity or undefined.
+- All seven panels render live data, and the Mistakes drill-down opens the
+  correct tag with real submission links.
+- Cache warm: `tourist`, `Errichto`, `SecondThread`, `neal`, `jiangly`.
+
+Ledger C0–C13 complete. Gates 1–4 closed.
+
+**If something turns out to be broken during rehearsal**, do not push a fix
+without saying so first: the freeze exists so that nobody discovers a surprise
+mid-demo. Bring it to P1, and P1 decides whether it is worth breaking the
+freeze or whether the demo script works around it.
+
+### Before you demo
+
+```powershell
+.\.venv\Scripts\python.exe scripts\seed.py        # warm the handles
+cd backend; ..\.venv\Scripts\python.exe -m uvicorn app.main:app --port 8000
+cd frontend; npm run dev
+```
+
+Keep one handle cold to prove on stage that it is live. If the dashboard loads
+blank with `Invalid hook call`, clear `frontend/node_modules/.vite` and restart
+with `npm run dev -- --force`.
