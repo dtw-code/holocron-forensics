@@ -68,95 +68,38 @@ on some clusters. It is honest output, but it reads as a bug to anyone who does
 not know Codeforces tags. Filtering `*`-prefixed tags out of the topic choice
 would be a one-line improvement — again, only if you have time.
 
-## P3 — the drill-down fix is merged but still does not work
+## P3 — drill-down works. P1 was wrong, twice.
 
-`62afbb4` is merged into main. The delegation approach is right and the tag
-matching is right — a synthetic click on a bar selects exactly the correct tag
-and renders its three submission links. **But a real mouse click still does
-nothing**, so the demo is unchanged.
+**Correction, and the error was P1's.** P1 reported the Mistakes drill-down as
+broken at Gate 3, and then reported `62afbb4` as not fixing it. Both reports
+were wrong. The drill-down works, and P3's original Gate 3 report was right.
 
-Root cause, captured from a document-level listener during a real click:
+The cause was P1's test harness, not your code. P1 drove the browser with click
+coordinates in an 800x600 frame while the page's CSS viewport is 1024x768 — a
+1.28x scale. Every click landed about 28% off target: in empty chart space, or
+on a different bar. That also explains the "selects a row three off" claim,
+which was P1's own coordinate error, not a Recharts offset, and the "event
+targets the svg surface" finding, which was simply a click that missed every
+bar. Apologies for the noise and for the time it cost you.
 
-```
-event.target = <svg class="recharts-surface">   // not the bar, dm = null
-```
+Verified on the merged tree, clicking the real rendered bars:
 
-Recharts replaces the bar node when the hover fill changes, so mousedown and
-mouseup land on different elements and the browser reports their **common
-ancestor** — the svg — as the click target. `closest("[data-mistake]")` then
-returns null. This is also why `onClick` on `<Bar>` never fired, and why only
-chart-level handlers ever did.
+| Bar clicked | Panel opened | Evidence links |
+| --- | --- | --- |
+| Slow to implement | Slow to implement | 3 |
+| Missed an edge case | Missed an edge case | 3 |
+| Crash: index, division or recursion | Crash: index, division or recursion | 3 |
 
-`click` is the wrong event. `pointerdown` fires before the node is swapped, so
-its target is the bar itself. Keep everything else:
+`62afbb4` itself is a good change and is staying: event delegation on
+`data-mistake` is robust to scroll and tooltip coordinates, `isAnimationActive`
+off removes the animation race, and the `role`/`tabIndex`/`aria-expanded`
+additions make the bars keyboard reachable, which the original `<Bar onClick>`
+was not. P1 tried `onPointerDownCapture` on top of it and reverted that: a
+plain click already reaches the bar, so it was unnecessary.
 
-```tsx
-onPointerDownCapture={(event) => toggleBar(event.target)}
-```
-
-Verify with a **real** click, not a dispatched one: click the top bar, confirm
-the heading below matches the top bar's label, then click a middle bar and
-confirm it changes. A synthetic `dispatchEvent` passes today and still leaves
-the demo broken.
-
-## Earlier notes on this defect (kept for context)
-
-**The Mistakes-panel drill-down does not work.** Your Gate 3 report lists it as
-passing; it does not pass on the merged tree. This matters more than its size:
-demo step 3 is "click the largest mistake bar and expand real submissions", and
-it is the moment that backs the whole evidence claim.
-
-How P1 verified it, so you do not have to re-do it: load a handle, open
-Mistakes, click any bar. The panel's text stays byte-identical (512 chars → 512)
-and `main` contains zero `a[href*="codeforces.com"]` nodes. Tested on `tourist`
-and `Errichto`, after a forced dep rebuild. The backend is **not** at fault —
-`/api/mistakes/{handle}` returns 3 examples for every tag.
-
-It is `frontend/src/lib/Profile.tsx:144`, the `onClick` on `<Bar>`.
-
-P1 tried four approaches in your file and **reverted all of them** — your file
-on main is untouched and still yours. Recording the dead ends so you do not
-spend the time again:
-
-1. `onClick` on `<Bar>` — never fires once `<Bar>` has `<Cell>` children.
-   This is the current code and the actual bug.
-2. `onClick` on each `<Cell>` — also never fires.
-3. `onClick` on `<BarChart>` — **fires reliably**, but both `activeTooltipIndex`
-   and `activeLabel` are three rows out inside your `overflow-auto` container,
-   so it opens the wrong tag's evidence under the right heading. That is worse
-   than the bug: it shows false evidence. Do not ship this one.
-4. A custom `shape` render prop with the handler on the returned `<rect>` —
-   the rect is hit-testable (`elementFromPoint` returns it) but the handler
-   never fires, because Recharts clones the returned element and overwrites
-   its props.
-
-The approach P1 was mid-way through when it ran out of lane, and would suggest:
-keep `onClick` on `<BarChart>` because it is the one that reliably fires, but
-ignore Recharts' idea of which row was hit and hit-test the real geometry from
-the event:
-
-```tsx
-onClick={(_state: unknown, e: React.MouseEvent) => {
-  const bar = document
-    .elementFromPoint(e.clientX, e.clientY)
-    ?.closest(".recharts-bar-rectangle");
-  const siblings = bar?.parentElement?.children;
-  if (!bar || !siblings) return;
-  const hit = rows[[...siblings].indexOf(bar)];
-  if (hit) set(hit.tag === tag ? "" : hit.tag);
-}}
-```
-
-Verify by clicking the **top** bar and confirming the heading underneath matches
-the **top** bar's label — approach 3 passes a careless look and still fails this.
-
-Your other two Gate 3 flags are both fine, do not spend time on either:
-
-- **Codeforces 403** on submission links is Codeforces refusing automated
-  clients. A judge clicking in a real browser is unaffected. The plan's
-  checklist item is "links to a submission URL that actually opens" — it does.
-- **Empty charts on an empty account** is correct behaviour, and the plan asks
-  only that such a handle "degrades gracefully rather than erroring". It does.
+Nothing is open in your lane. Your two Gate 3 warnings remain non-issues: the
+Codeforces 403 affects automated clients only, and empty charts on an empty
+account is what the plan asks for.
 
 ## Protocol from here
 
@@ -182,7 +125,7 @@ If that lists a file outside your paths, undo it.
 | Print report produces a clean page | P3 reports yes |
 | README: two commands and the taxonomy paragraph | yes |
 | One sentence on why this is not cheating | yes, in the README |
-| **Mistakes drill-down** | **broken, see the P3 section** |
+| Mistakes drill-down | works: each bar opens its own tag with 3 evidence links |
 
 `make seed` now exists and doubles as the pre-demo check: it warms each handle
 and then builds chains, mistake profile and report the way the routes do, so a
@@ -191,8 +134,5 @@ Cached right now: `tourist`, `Errichto`, `SecondThread`, `neal`, `jiangly`.
 
 ## What P1 does next
 
-C13 is done. The only thing between here and Gate 4 is the drill-down. P1 will
-not call the freeze while it is open: it is demo step 3 and the evidence claim
-the whole pitch rests on. If P3 cannot land it, say so and P1 freezes with the
-fallback — cut the Mistakes bar click from the demo script and drill into
-evidence from the Report panel, which works today.
+C13 is done and the checklist is clean. Nothing is blocking Gate 4 on the code
+side; the freeze is P1's call to announce.
