@@ -1,3 +1,4 @@
+import { Report } from "./lib/Report";
 import { Recurring, Contests, Difficulty, Pressure } from "./lib/Analysis";
 import { Overview, Mistakes } from "./lib/Profile";
 import { Component, ReactNode, useState } from "react";
@@ -32,6 +33,7 @@ function panel(tab: Tab, d: Dashboard) {
   if (tab === "contests") return <Contests c={d.contests.data} />;
   if (tab === "difficulty") return <Difficulty d={d.difficulty.data} />;
   if (tab === "timepressure") return <Pressure d={d} />;
+  if (tab === "report") return <Report report={d.report.data} />;
   return null;
 }
 export default function App() {

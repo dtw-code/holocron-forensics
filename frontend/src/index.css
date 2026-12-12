@@ -110,3 +110,64 @@ a {
 a:hover {
   text-decoration: underline;
 }
+.action {
+  background: #12322f;
+}
+.action b {
+  color: var(--mint);
+}
+meter::-webkit-meter-optimum-value {
+  background: var(--mint);
+}
+@page {
+  size: A4;
+  margin: 14mm;
+}
+@media print {
+  header,
+  nav,
+  button {
+    display: none !important;
+  }
+  :root,
+  body,
+  main,
+  article,
+  article *,
+  small {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+  .wrap {
+    width: 100%;
+  }
+  :root {
+    font-size: 11pt;
+  }
+  section {
+    break-inside: avoid;
+    border-color: #999;
+    padding: 12pt;
+    margin-bottom: 12pt;
+  }
+  article h2 {
+    font-size: 15pt;
+    break-after: avoid;
+  }
+  article > h2 {
+    font-size: 20pt;
+  }
+  article a {
+    padding: 5pt 0;
+    border-color: #ccc;
+  }
+  .action {
+    border: 1px solid #aaa;
+    margin-top: 10pt;
+    padding: 8pt;
+  }
+  meter {
+    print-color-adjust: exact;
+  }
+}
