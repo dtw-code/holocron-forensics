@@ -119,9 +119,12 @@ state. Handle `__notingested__` always returns that 404, for testing it.
 | `GET /api/longitudinal/{handle}` | monthly windows, consistency, trends | P2 |
 | `GET /api/report/{handle}` | ranked findings with evidence and objectives | P2 |
 
-Until a real router lands, `routes_stub.py` serves the fixture for each path,
-validated through the real response model. `GET /` reports which layers are
-live. Set `HOLOCRON_STUBS=0` to turn the fallbacks off.
+All twelve endpoints are now served by real code: `routes_core.py` reads the
+disk cache, and `routes_analytics.py` runs P2's six pure functions over the
+chains built from it. `routes_stub.py` is registered last and only answers a
+path no real router claims, serving that path's fixture through the real
+response model. `GET /` reports which layers are live; `HOLOCRON_STUBS=0`
+turns the fallbacks off entirely, which is how the integration tests run.
 
 ## Fixtures
 
@@ -146,6 +149,16 @@ are self-consistent (`attemptCount`, `wastedSubmissions`, `attemptsToSolve` and
 `solvedAt` all agree with `verdictSequence`), every report finding carries a real
 submission URL, and every stub endpoint returns the contract shape and the one
 empty state.
+
+Its last section runs the **real** routers with the stubs absent, against a
+cache built from the frozen fixtures: no network, no live handle. That is the
+check the stub tests cannot make — a broken route, a mis-wired analytics
+function or a drifted response model is invisible while a fixture answers the
+same path. It asserts all nine GET endpoints return their model, the handle
+lookup is case-insensitive and returns the canonical capitalisation, the
+mistake profile counts exactly the tags present on the chains, every ranked
+finding cites an ingested chain by `problemKey` and a real submission URL, and
+the 404 empty state still holds with no fixture behind it.
 
 ## Known limits, stated plainly
 

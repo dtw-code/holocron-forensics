@@ -169,7 +169,10 @@ def test_health():
 
 def test_root_reports_live_layers():
     body = TestClient(app).get("/").json()
-    assert body["layers"]["stubs"] is True
+    layers = body["layers"]
+    assert layers["core"] is True and layers["analytics"] is True
+    # The fallbacks are on unless HOLOCRON_STUBS=0, so the suite passes either way.
+    assert layers["stubs"] is (os.environ.get("HOLOCRON_STUBS", "1") != "0")
 
 
 def test_ingest_stub():
@@ -206,3 +209,144 @@ def test_code_review_stub_shape():
     r = client.post("/api/code-review", json={"source": "int main(){}", "language": "cpp"})
     assert r.status_code == 200
     assert r.json()["findings"] == []
+
+
+# ------------------------------------------------- Gate 3: the real routers
+# The stub router answers every path, so a broken real route is invisible in
+# the tests above. These run with the stubs absent, against a cache built from
+# the frozen fixtures, so core and analytics are exercised for real: route
+# wiring, store.load_chains_and_meta, the classifier, P2's six functions and
+# every response model, with no network and no live Codeforces handle.
+
+LIVE_HANDLE = "Integration_User"
+
+
+@pytest.fixture(scope="module")
+def live_client(tmp_path_factory):
+    from app import routes_analytics, store
+    from app.routes_core import router as core_router
+
+    cache = tmp_path_factory.mktemp("cache")
+    submissions = load("submissions.json")["submissions"]
+    profile = load("profile.json")
+    record = {
+        "handle": LIVE_HANDLE,
+        "cachedAt": 1765645500,
+        "user": {
+            "handle": LIVE_HANDLE,
+            "rank": profile["rank"],
+            "rating": profile["rating"],
+            "maxRating": profile["maxRating"],
+            "maxRank": profile["maxRank"],
+            "country": profile["country"],
+            "organization": profile["organization"],
+            "registrationTimeSeconds": profile["registeredAt"],
+        },
+        "ratingHistory": profile["ratingHistory"],
+        "submissions": [dict(s, handle=LIVE_HANDLE) for s in submissions],
+    }
+    with open(cache / f"{LIVE_HANDLE.lower()}.json", "w", encoding="utf-8") as f:
+        json.dump(record, f)
+
+    previous = os.environ.get("HOLOCRON_CACHE_DIR")
+    os.environ["HOLOCRON_CACHE_DIR"] = str(cache)
+    assert store.load(LIVE_HANDLE) is not None, "cache dir override must apply"
+
+    live_app = FastAPI()
+    live_app.include_router(core_router)
+    live_app.include_router(
+        routes_analytics.create_router(store.load_chains_and_meta)
+    )
+    try:
+        yield TestClient(live_app)
+    finally:
+        if previous is None:
+            os.environ.pop("HOLOCRON_CACHE_DIR", None)
+        else:
+            os.environ["HOLOCRON_CACHE_DIR"] = previous
+
+
+LIVE_ENDPOINTS = [
+    ("profile", schemas.Profile),
+    ("mistakes", schemas.MistakeProfile),
+    ("chains", schemas.ChainsResponse),
+    ("recurring", schemas.RecurringResponse),
+    ("contests", schemas.ContestsResponse),
+    ("difficulty", schemas.DifficultyResponse),
+    ("timepressure", schemas.TimePressureResponse),
+    ("longitudinal", schemas.LongitudinalResponse),
+    ("report", schemas.ReportResponse),
+]
+
+
+@pytest.mark.parametrize("path,model", LIVE_ENDPOINTS)
+def test_live_endpoint_answers_the_contract(live_client, path, model):
+    r = live_client.get(f"/api/{path}/{LIVE_HANDLE}")
+    assert r.status_code == 200, r.text
+    body = r.json()
+    model.model_validate(body)
+    assert body["handle"] == LIVE_HANDLE
+    assert body["generatedAt"] > 0
+
+
+@pytest.mark.parametrize("path,_model", LIVE_ENDPOINTS)
+def test_live_endpoint_keeps_the_one_empty_state(live_client, path, _model):
+    r = live_client.get(f"/api/{path}/{NOT_INGESTED_HANDLE}")
+    assert r.status_code == 404
+    assert r.json() == {"detail": "not ingested"}
+
+
+def test_live_handle_lookup_ignores_case(live_client):
+    r = live_client.get(f"/api/profile/{LIVE_HANDLE.lower()}")
+    assert r.status_code == 200, r.text
+    assert r.json()["handle"] == LIVE_HANDLE, "the cached canonical handle wins"
+
+
+def test_live_chains_and_mistakes_agree(live_client):
+    chains = live_client.get(f"/api/chains/{LIVE_HANDLE}").json()["chains"]
+    assert chains, "the fixture submissions must produce chains"
+    mistakes = live_client.get(f"/api/mistakes/{LIVE_HANDLE}").json()
+    assert mistakes["totalChains"] == len(chains)
+    tagged = {t for c in chains for t in c["mistakeTags"]}
+    fired = {row["tag"] for row in mistakes["mistakes"] if row["count"] > 0}
+    assert fired == tagged, "the profile must count exactly the tags on the chains"
+    assert tagged <= set(MISTAKE_TAGS), "no tag outside the frozen taxonomy"
+
+
+def test_live_report_evidence_points_at_real_submissions(live_client):
+    """Every ranked finding must be traceable, or the system is a predictor."""
+    keys = {
+        c["problemKey"]
+        for c in live_client.get(f"/api/chains/{LIVE_HANDLE}").json()["chains"]
+    }
+    report = live_client.get(f"/api/report/{LIVE_HANDLE}").json()
+    assert report["findings"], "a year of history must produce findings"
+    for finding in report["findings"]:
+        assert finding["evidence"], f"{finding['id']} carries no evidence"
+        for item in finding["evidence"]:
+            assert item["url"].startswith("https://codeforces.com/")
+            assert item["problemKey"] in keys, "evidence must cite an ingested chain"
+
+
+def test_live_core_and_analytics_cover_every_contract_path(live_client):
+    paths = {
+        route.path
+        for route in live_client.app.routes
+        if getattr(route, "methods", None)
+    }
+    expected = {"/api/health", "/api/ingest", "/api/code-review"} | {
+        f"/api/{name}/{{handle}}" for name, _ in LIVE_ENDPOINTS
+    }
+    assert expected <= paths, f"missing real routes: {sorted(expected - paths)}"
+
+
+def test_live_code_review_flags_an_overflow(live_client):
+    source = "long long solve(){\n  int total = a * b;\n  return total;\n}\n"
+    r = live_client.post(
+        "/api/code-review", json={"source": source, "language": "GNU C++20"}
+    )
+    assert r.status_code == 200, r.text
+    findings = r.json()["findings"]
+    assert [f["rule"] for f in findings] == ["int-product"]
+    assert findings[0]["line"] == 2
+    assert findings[0]["relatedTag"] in MISTAKE_TAGS
