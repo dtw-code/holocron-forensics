@@ -34,6 +34,34 @@ source .venv/bin/activate && pip install -r requirements.txt`, or `make api` /
 The dashboard works before the backend does: the frontend falls back to the
 contract fixtures per endpoint and flags those panels as sample data.
 
+## Before a demo: warm the cache
+
+Codeforces allows roughly one request every two seconds, and a cold ingest of a
+heavy handle costs several calls. Never let a demo be the first fetch of a
+handle. Pre-warm the four demo handles:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\seed.py
+```
+
+It ingests each handle and then builds the chains, the mistake profile and the
+ranked report exactly as the routes do, so it is a smoke test as well as a
+cache fill — a handle that ingests but yields no findings is reported as a
+failure, and the exit code is non-zero if any handle is not demo-ready:
+
+```text
+  tourist           ok   5529 submissions  3288 chains  12/12 tags  6 findings    0.1s
+  jiangly           ok  11249 submissions  8213 chains  12/12 tags  6 findings    8.0s
+```
+
+`--check` reports what is already cached and fetches nothing, `--force`
+re-fetches, and handles can be named on the command line or in
+`HOLOCRON_DEMO_HANDLES`. Keep one handle deliberately cold to prove on stage
+that it is live and not a recording; a cold heavy handle takes about 8 seconds.
+
+On macOS or Linux the Makefile wraps the same things: `make api`, `make web`,
+`make seed`, `make check`, `make test`. `make help` lists them.
+
 ## The mistake taxonomy
 
 Codeforces does not expose submission source, so a mistake is **inferred from
