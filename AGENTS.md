@@ -16,10 +16,10 @@ C0–C13 and gates 1–4.
 | C5–C7 analytics and routes | P2 | done, on main |
 | C8–C11 dashboard | P3 | done, on main |
 | C12 integration | P1 | done, on main |
-| **C13 run scripts, demo seed, env config, README** | **P1** | **not started** |
+| C13 run scripts, demo seed, env config, README | P1 | done, on main |
 | Gate 4 freeze | P1 | blocked, see below |
 
-`main` is at `6fbee27`. `origin/feat/analytics` and `origin/feat/dashboard`
+`main` is at `747c189`. `origin/feat/analytics` and `origin/feat/dashboard`
 have **no commits that are not already in main**. There is nothing left for P1
 to merge. If you push a fix, say so in chat and P1 merges it.
 
@@ -139,9 +139,29 @@ git diff --name-only origin/main...HEAD
 
 If that lists a file outside your paths, undo it.
 
+## Judging checklist, walked
+
+| Item | State |
+| --- | --- |
+| Every PS capability visible in the UI | yes, all seven panels on live data |
+| Two handles work, one never cached before | yes: `jiangly` cold 8.0s, `tourist` warm 0.1s |
+| A handle with no contest history degrades gracefully | yes, backend: all nine endpoints 200, no NaN, Infinity or undefined |
+| No panel shows NaN, undefined, null or an empty chart | backend clean; an empty account still draws empty charts in the UI (P3) |
+| Every report finding links to a submission URL that opens | yes, in a browser; Codeforces 403s automated clients only |
+| Print report produces a clean page | P3 reports yes |
+| README: two commands and the taxonomy paragraph | yes |
+| One sentence on why this is not cheating | yes, in the README |
+| **Mistakes drill-down** | **broken, see the P3 section** |
+
+`make seed` now exists and doubles as the pre-demo check: it warms each handle
+and then builds chains, mistake profile and report the way the routes do, so a
+handle that ingests but yields nothing fails loudly. Run it before judging.
+Cached right now: `tourist`, `Errichto`, `SecondThread`, `neal`, `jiangly`.
+
 ## What P1 does next
 
-C13 — run scripts, demo seed, env config, README — then Gate 4. P1 will not
-call the freeze while the drill-down is open. If P3 cannot land it, the
-fallback is to cut the Mistakes bar click from the demo script and drill into
-evidence from the Report panel, which works today; say so and P1 will freeze.
+C13 is done. The only thing between here and Gate 4 is the drill-down. P1 will
+not call the freeze while it is open: it is demo step 3 and the evidence claim
+the whole pitch rests on. If P3 cannot land it, say so and P1 freezes with the
+fallback — cut the Mistakes bar click from the demo script and drill into
+evidence from the Report panel, which works today.
