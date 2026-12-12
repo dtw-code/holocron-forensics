@@ -3,6 +3,16 @@ from math import ceil
 from ..constants import MISTAKE_LABELS, SUBMISSION_URL, VERDICT_OK, band_for_rating
 from . import contest_behaviour, difficulty, longitudinal, recurring, time_pressure
 
+REPORT_LABELS = {
+    "MISREAD_STATEMENT": "Possible statement misreads",
+    "WRONG_ALGORITHM_CHOICE": "Possible algorithm mismatches",
+}
+TIME_WINDOWS = {
+    "30-60": "from minute 30 up to minute 60",
+    "60-90": "from minute 60 up to minute 90",
+    "90+": "at or after minute 90",
+}
+
 OBJECTIVES = {
     "MISREAD_STATEMENT": "Before submitting, restate the binding constraints and check the smallest legal input.",
     "EDGE_CASE_BOUNDARY": "Run tests at the minimum, maximum, and boundary values before submitting.",
@@ -62,7 +72,7 @@ def build(chains: list[dict], submissions: list[dict], meta: dict) -> dict:
         tag, topic = cluster["tag"], cluster["topic"]
         matches = [c for c in chains if tag in c["mistakeTags"] and topic in c["tags"]]
         add(
-            "recurring", cluster["score"], f"{cluster['label']} on {topic} problems",
+            "recurring", cluster["score"], f"{REPORT_LABELS.get(tag, cluster['label'])} on problems tagged {topic!r}",
             cluster["occurrences"],
             f"This pattern appeared in {cluster['occurrences']} attempt chains across "
             f"{cluster['affectedProblems']} problems, with {cluster['wastedSubmissions']} failed submissions.",
@@ -93,8 +103,8 @@ def build(chains: list[dict], submissions: list[dict], meta: dict) -> dict:
         add(
             "pressure", 2 * len(failures), "First attempts get less accurate later in contests",
             len(group),
-            f"You passed {len(group) - len(failures)} of {len(group)} first attempts in "
-            f"{last['label'].lower()}, compared with {early_ok} of {len(early)} in the first 30 minutes.",
+            f"You passed {len(group) - len(failures)} of {len(group)} first attempts "
+            f"{TIME_WINDOWS[last['bucket']]}, compared with {early_ok} of {len(early)} in the first 30 minutes.",
             failures, "Reserve the final minute before submitting to check constraints and run a boundary case.",
             [last["topMistakeTag"]] if last["topMistakeTag"] else [], first_only=True,
         )
@@ -116,7 +126,7 @@ def build(chains: list[dict], submissions: list[dict], meta: dict) -> dict:
             continue
         matches = [c for c in chains if tag in c["mistakeTags"]]
         add(
-            "history", len(matches), f"{MISTAKE_LABELS[tag]} recurs across months", len(matches),
+            "history", len(matches), f"Recurring pattern across months for {REPORT_LABELS.get(tag, MISTAKE_LABELS[tag]).lower()}", len(matches),
             f"This pattern appeared in {len(matches)} attempt chains over "
             f"{present} of {len(windows)} tracked months.",
             matches, OBJECTIVES[tag], [tag],
