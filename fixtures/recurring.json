@@ -1,0 +1,222 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "clusters": [
+    {
+      "tag": "MISREAD_STATEMENT",
+      "label": "Misread the statement",
+      "topic": "dp",
+      "occurrences": 14,
+      "affectedProblems": 14,
+      "wastedSubmissions": 31,
+      "severity": 2,
+      "score": 90.0,
+      "trend": "improving",
+      "firstSeen": 1765639740,
+      "lastSeen": 1794670800,
+      "exampleProblemKeys": [
+        "1992D",
+        "1987E",
+        "1987D"
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "topic": "dp",
+      "occurrences": 10,
+      "affectedProblems": 10,
+      "wastedSubmissions": 18,
+      "severity": 3,
+      "score": 84.0,
+      "trend": "worsening",
+      "firstSeen": 1769718120,
+      "lastSeen": 1793299680,
+      "exampleProblemKeys": [
+        "1990D",
+        "1981D",
+        "1979D"
+      ]
+    },
+    {
+      "tag": "MISREAD_STATEMENT",
+      "label": "Misread the statement",
+      "topic": "data structures",
+      "occurrences": 12,
+      "affectedProblems": 12,
+      "wastedSubmissions": 26,
+      "severity": 2,
+      "score": 76.0,
+      "trend": "improving",
+      "firstSeen": 1765639740,
+      "lastSeen": 1794670800,
+      "exampleProblemKeys": [
+        "1992D",
+        "1987D",
+        "1976D"
+      ]
+    },
+    {
+      "tag": "GIVE_UP_ABANDONED",
+      "label": "Abandoned after failing",
+      "topic": "dp",
+      "occurrences": 13,
+      "affectedProblems": 13,
+      "wastedSubmissions": 25,
+      "severity": 2,
+      "score": 76.0,
+      "trend": "stable",
+      "firstSeen": 1771085280,
+      "lastSeen": 1793299680,
+      "exampleProblemKeys": [
+        "1990D",
+        "1981D",
+        "1979D"
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "topic": "data structures",
+      "occurrences": 8,
+      "affectedProblems": 8,
+      "wastedSubmissions": 16,
+      "severity": 3,
+      "score": 72.0,
+      "trend": "worsening",
+      "firstSeen": 1769718120,
+      "lastSeen": 1793299680,
+      "exampleProblemKeys": [
+        "1990D",
+        "1981D",
+        "1979D"
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "topic": "greedy",
+      "occurrences": 7,
+      "affectedProblems": 7,
+      "wastedSubmissions": 14,
+      "severity": 3,
+      "score": 63.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "topic": "math",
+      "occurrences": 7,
+      "affectedProblems": 7,
+      "wastedSubmissions": 14,
+      "severity": 3,
+      "score": 63.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    },
+    {
+      "tag": "WRONG_ALGORITHM_CHOICE",
+      "label": "Wrong approach, not a bug",
+      "topic": "greedy",
+      "occurrences": 6,
+      "affectedProblems": 6,
+      "wastedSubmissions": 13,
+      "severity": 3,
+      "score": 57.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    },
+    {
+      "tag": "WRONG_ALGORITHM_CHOICE",
+      "label": "Wrong approach, not a bug",
+      "topic": "math",
+      "occurrences": 6,
+      "affectedProblems": 6,
+      "wastedSubmissions": 13,
+      "severity": 3,
+      "score": 57.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "topic": "binary search",
+      "occurrences": 6,
+      "affectedProblems": 6,
+      "wastedSubmissions": 12,
+      "severity": 3,
+      "score": 54.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    },
+    {
+      "tag": "GIVE_UP_ABANDONED",
+      "label": "Abandoned after failing",
+      "topic": "data structures",
+      "occurrences": 9,
+      "affectedProblems": 9,
+      "wastedSubmissions": 17,
+      "severity": 2,
+      "score": 52.0,
+      "trend": "worsening",
+      "firstSeen": 1771085280,
+      "lastSeen": 1793299680,
+      "exampleProblemKeys": [
+        "1990D",
+        "1981D",
+        "1979D"
+      ]
+    },
+    {
+      "tag": "WRONG_ALGORITHM_CHOICE",
+      "label": "Wrong approach, not a bug",
+      "topic": "binary search",
+      "occurrences": 5,
+      "affectedProblems": 5,
+      "wastedSubmissions": 11,
+      "severity": 3,
+      "score": 48.0,
+      "trend": "stable",
+      "firstSeen": 1765637760,
+      "lastSeen": 1796484780,
+      "exampleProblemKeys": [
+        "1998C",
+        "1987C",
+        "1976C"
+      ]
+    }
+  ]
+}

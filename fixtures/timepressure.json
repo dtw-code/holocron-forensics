@@ -1,0 +1,40 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "buckets": [
+    {
+      "bucket": "0-30",
+      "label": "First 30 min",
+      "submissions": 21,
+      "firstAttemptAccuracy": 0.7,
+      "wastedShare": 0.286,
+      "topMistakeTag": "EDGE_CASE_BOUNDARY"
+    },
+    {
+      "bucket": "30-60",
+      "label": "30 to 60 min",
+      "submissions": 31,
+      "firstAttemptAccuracy": 0.474,
+      "wastedShare": 0.581,
+      "topMistakeTag": "MISREAD_STATEMENT"
+    },
+    {
+      "bucket": "60-90",
+      "label": "60 to 90 min",
+      "submissions": 29,
+      "firstAttemptAccuracy": 0.091,
+      "wastedShare": 0.655,
+      "topMistakeTag": "MISREAD_STATEMENT"
+    },
+    {
+      "bucket": "90+",
+      "label": "After 90 min",
+      "submissions": 21,
+      "firstAttemptAccuracy": 0.0,
+      "wastedShare": 0.714,
+      "topMistakeTag": "MEMORY_BLOWUP"
+    }
+  ],
+  "rushPenalty": 0.7,
+  "verdict": "First-attempt accuracy drops 70 points between the opening 30 minutes and after 90 min"
+}

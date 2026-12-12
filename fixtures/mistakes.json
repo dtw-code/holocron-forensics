@@ -1,0 +1,571 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "totalChains": 68,
+  "totalMistakes": 99,
+  "mistakes": [
+    {
+      "tag": "MISREAD_STATEMENT",
+      "label": "Misread the statement",
+      "count": 21,
+      "share": 0.212,
+      "severity": 2,
+      "affectedProblems": 21,
+      "examples": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1992,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1945,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1945/submission/290112598"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "contestId": 1952,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        }
+      ]
+    },
+    {
+      "tag": "GIVE_UP_ABANDONED",
+      "label": "Abandoned after failing",
+      "count": 18,
+      "share": 0.182,
+      "severity": 2,
+      "affectedProblems": 18,
+      "examples": [
+        {
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "contestId": 1979,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1979/submission/290155999"
+        },
+        {
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "contestId": 1944,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "MEMORY_LIMIT_EXCEEDED",
+            "IDLENESS_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1944/submission/290151706"
+        },
+        {
+          "problemKey": "1945E",
+          "problemName": "Shortest Cycle",
+          "problemRating": 1900,
+          "contestId": 1945,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "MEMORY_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1945/submission/290115217"
+        }
+      ]
+    },
+    {
+      "tag": "COMPLEXITY_TLE",
+      "label": "Too slow for the constraints",
+      "count": 17,
+      "share": 0.172,
+      "severity": 3,
+      "affectedProblems": 17,
+      "examples": [
+        {
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "contestId": 1979,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1979/submission/290155999"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "contestId": 1952,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        },
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "contestId": 1922,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        }
+      ]
+    },
+    {
+      "tag": "WRONG_ALGORITHM_CHOICE",
+      "label": "Wrong approach, not a bug",
+      "count": 9,
+      "share": 0.091,
+      "severity": 3,
+      "affectedProblems": 9,
+      "examples": [
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "contestId": 1952,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        },
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "contestId": 1922,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        },
+        {
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "contestId": 1998,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "TIME_LIMIT_EXCEEDED",
+            "OK"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1998/submission/290146233"
+        }
+      ]
+    },
+    {
+      "tag": "EDGE_CASE_BOUNDARY",
+      "label": "Missed an edge case",
+      "count": 8,
+      "share": 0.081,
+      "severity": 2,
+      "affectedProblems": 8,
+      "examples": [
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "contestId": 1922,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        },
+        {
+          "problemKey": "1992C",
+          "problemName": "Queries on a Permutation",
+          "problemRating": 1500,
+          "contestId": 1992,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "WRONG_ANSWER"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1992/submission/290142055"
+        },
+        {
+          "problemKey": "1960C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "contestId": 1960,
+          "verdictSequence": [
+            "COMPILATION_ERROR",
+            "WRONG_ANSWER"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1960/submission/290153005"
+        }
+      ]
+    },
+    {
+      "tag": "SLOW_IMPLEMENTATION",
+      "label": "Slow to implement",
+      "count": 7,
+      "share": 0.071,
+      "severity": 1,
+      "affectedProblems": 7,
+      "examples": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1992,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "contestId": 1922,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        },
+        {
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "contestId": 1998,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "TIME_LIMIT_EXCEEDED",
+            "OK"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1998/submission/290146233"
+        }
+      ]
+    },
+    {
+      "tag": "MEMORY_BLOWUP",
+      "label": "Memory blown",
+      "count": 5,
+      "share": 0.051,
+      "severity": 1,
+      "affectedProblems": 5,
+      "examples": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1992,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "contestId": 1944,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "MEMORY_LIMIT_EXCEEDED",
+            "IDLENESS_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1944/submission/290151706"
+        },
+        {
+          "problemKey": "1945E",
+          "problemName": "Shortest Cycle",
+          "problemRating": 1900,
+          "contestId": 1945,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "MEMORY_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1945/submission/290115217"
+        }
+      ]
+    },
+    {
+      "tag": "OVERFLOW_SUSPECTED",
+      "label": "Suspected integer overflow",
+      "count": 4,
+      "share": 0.04,
+      "severity": 2,
+      "affectedProblems": 4,
+      "examples": [
+        {
+          "problemKey": "1992C",
+          "problemName": "Queries on a Permutation",
+          "problemRating": 1500,
+          "contestId": 1992,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "WRONG_ANSWER"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1992/submission/290142055"
+        },
+        {
+          "problemKey": "1987C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "contestId": 1987,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "TIME_LIMIT_EXCEEDED",
+            "OK"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1987/submission/290137513"
+        },
+        {
+          "problemKey": "1967C",
+          "problemName": "Range Median",
+          "problemRating": 1500,
+          "contestId": 1967,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "WRONG_ANSWER"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1967/submission/290125462"
+        }
+      ]
+    },
+    {
+      "tag": "PATCH_LOOP",
+      "label": "Patching instead of re-reading",
+      "count": 4,
+      "share": 0.04,
+      "severity": 2,
+      "affectedProblems": 4,
+      "examples": [
+        {
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1945,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1945/submission/290112598"
+        },
+        {
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "contestId": 1979,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1979/submission/290155999"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "contestId": 1952,
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 4,
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        }
+      ]
+    },
+    {
+      "tag": "RUNTIME_INDEX_ERROR",
+      "label": "Crash: index, division or recursion",
+      "count": 3,
+      "share": 0.03,
+      "severity": 1,
+      "affectedProblems": 3,
+      "examples": [
+        {
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "contestId": 1945,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 5,
+          "url": "https://codeforces.com/contest/1945/submission/290112598"
+        },
+        {
+          "problemKey": "1987E",
+          "problemName": "Graph Rebuild",
+          "problemRating": 1900,
+          "contestId": 1987,
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "OK"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1987/submission/290140192"
+        },
+        {
+          "problemKey": "1961C",
+          "problemName": "Candy Boxes",
+          "problemRating": 1500,
+          "contestId": 1961,
+          "verdictSequence": [
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1961/submission/290122004"
+        }
+      ]
+    },
+    {
+      "tag": "INTERACTIVE_FLUSH",
+      "label": "Interactive problem, output not flushed",
+      "count": 2,
+      "share": 0.02,
+      "severity": 1,
+      "affectedProblems": 2,
+      "examples": [
+        {
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "contestId": 1944,
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "MEMORY_LIMIT_EXCEEDED",
+            "IDLENESS_LIMIT_EXCEEDED"
+          ],
+          "attemptCount": 3,
+          "url": "https://codeforces.com/contest/1944/submission/290151706"
+        },
+        {
+          "problemKey": "1952C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "contestId": 1952,
+          "verdictSequence": [
+            "IDLENESS_LIMIT_EXCEEDED",
+            "OK"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1952/submission/290117345"
+        }
+      ]
+    },
+    {
+      "tag": "COMPILE_HASTE",
+      "label": "Submitted without compiling",
+      "count": 1,
+      "share": 0.01,
+      "severity": 1,
+      "affectedProblems": 1,
+      "examples": [
+        {
+          "problemKey": "1960C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "contestId": 1960,
+          "verdictSequence": [
+            "COMPILATION_ERROR",
+            "WRONG_ANSWER"
+          ],
+          "attemptCount": 2,
+          "url": "https://codeforces.com/contest/1960/submission/290153005"
+        }
+      ]
+    }
+  ]
+}

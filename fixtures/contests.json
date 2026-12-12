@@ -1,0 +1,495 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "contests": [
+    {
+      "contestId": 1998,
+      "contestName": "Codeforces Round 965 (Div. 2)",
+      "startedAt": 1796481300,
+      "ratingBefore": 1490,
+      "ratingAfter": 1512,
+      "ratingDelta": 22,
+      "rank": 4210,
+      "problemsAttempted": 4,
+      "problemsSolved": 4,
+      "wastedSubmissions": 3,
+      "abandonedCount": 0,
+      "solveOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 52.0,
+        "B": 3.0,
+        "C": 32.0,
+        "D": 53.0
+      },
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "contestId": 1992,
+      "contestName": "Codeforces Round 961 (Div. 2)",
+      "startedAt": 1794666900,
+      "ratingBefore": 1534,
+      "ratingAfter": 1490,
+      "ratingDelta": -44,
+      "rank": 6730,
+      "problemsAttempted": 4,
+      "problemsSolved": 2,
+      "wastedSubmissions": 7,
+      "abandonedCount": 2,
+      "solveOrder": [
+        "B",
+        "D"
+      ],
+      "expectedOrder": [
+        "B",
+        "D"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 19.0,
+        "B": 7.0,
+        "C": 20.0,
+        "D": 86.0
+      },
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "MISREAD_STATEMENT",
+        "SLOW_IMPLEMENTATION",
+        "OVERFLOW_SUSPECTED",
+        "EDGE_CASE_BOUNDARY",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "contestId": 1987,
+      "contestName": "Codeforces Round 958 (Div. 2)",
+      "startedAt": 1791642900,
+      "ratingBefore": 1472,
+      "ratingAfter": 1534,
+      "ratingDelta": 62,
+      "rank": 3410,
+      "problemsAttempted": 5,
+      "problemsSolved": 5,
+      "wastedSubmissions": 6,
+      "abandonedCount": 0,
+      "solveOrder": [
+        "B",
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "outOfOrder": true,
+      "minutesPerProblem": {
+        "A": 11.0,
+        "B": 11.0,
+        "C": 40.0,
+        "D": 37.0,
+        "E": 41.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "RUNTIME_INDEX_ERROR",
+        "OVERFLOW_SUSPECTED",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE"
+      ]
+    },
+    {
+      "contestId": 1981,
+      "contestName": "Educational Codeforces Round 171 (Div. 2)",
+      "startedAt": 1788618900,
+      "ratingBefore": 1503,
+      "ratingAfter": 1472,
+      "ratingDelta": -31,
+      "rank": 5890,
+      "problemsAttempted": 4,
+      "problemsSolved": 3,
+      "wastedSubmissions": 3,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 11.0,
+        "B": 4.0,
+        "C": 38.0,
+        "D": 29.0
+      },
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED",
+        "OVERFLOW_SUSPECTED"
+      ]
+    },
+    {
+      "contestId": 1976,
+      "contestName": "Codeforces Round 952 (Div. 2)",
+      "startedAt": 1784990100,
+      "ratingBefore": 1461,
+      "ratingAfter": 1503,
+      "ratingDelta": 42,
+      "rank": 3980,
+      "problemsAttempted": 4,
+      "problemsSolved": 3,
+      "wastedSubmissions": 4,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 30.0,
+        "B": 22.0,
+        "C": 24.0,
+        "D": 13.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "contestId": 1972,
+      "contestName": "Codeforces Round 949 (Div. 2)",
+      "startedAt": 1783175700,
+      "ratingBefore": 1489,
+      "ratingAfter": 1461,
+      "ratingDelta": -28,
+      "rank": 6210,
+      "problemsAttempted": 4,
+      "problemsSolved": 3,
+      "wastedSubmissions": 6,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 22.0,
+        "B": 18.0,
+        "C": 16.0,
+        "D": 24.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "GIVE_UP_ABANDONED",
+        "SLOW_IMPLEMENTATION",
+        "EDGE_CASE_BOUNDARY"
+      ]
+    },
+    {
+      "contestId": 1967,
+      "contestName": "Educational Codeforces Round 168 (Div. 2)",
+      "startedAt": 1780756500,
+      "ratingBefore": 1448,
+      "ratingAfter": 1489,
+      "ratingDelta": 41,
+      "rank": 4380,
+      "problemsAttempted": 4,
+      "problemsSolved": 3,
+      "wastedSubmissions": 3,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "A",
+        "B",
+        "D"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "D"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 4.0,
+        "B": 14.0,
+        "C": 32.0,
+        "D": 36.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "OVERFLOW_SUSPECTED",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "contestId": 1961,
+      "contestName": "Codeforces Round 942 (Div. 2)",
+      "startedAt": 1778337300,
+      "ratingBefore": 1377,
+      "ratingAfter": 1448,
+      "ratingDelta": 71,
+      "rank": 5120,
+      "problemsAttempted": 4,
+      "problemsSolved": 3,
+      "wastedSubmissions": 3,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "B",
+        "A",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outOfOrder": true,
+      "minutesPerProblem": {
+        "A": 3.0,
+        "B": 36.0,
+        "C": 42.0,
+        "D": 4.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "GIVE_UP_ABANDONED",
+        "RUNTIME_INDEX_ERROR"
+      ]
+    },
+    {
+      "contestId": 1952,
+      "contestName": "Educational Codeforces Round 165 (Div. 2)",
+      "startedAt": 1775918100,
+      "ratingBefore": 1402,
+      "ratingAfter": 1377,
+      "ratingDelta": -25,
+      "rank": 6650,
+      "problemsAttempted": 5,
+      "problemsSolved": 4,
+      "wastedSubmissions": 5,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outOfOrder": true,
+      "minutesPerProblem": {
+        "A": 8.0,
+        "B": 12.0,
+        "C": 39.0,
+        "D": 32.0,
+        "E": 15.0
+      },
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED",
+        "INTERACTIVE_FLUSH",
+        "MISREAD_STATEMENT",
+        "WRONG_ALGORITHM_CHOICE",
+        "PATCH_LOOP"
+      ]
+    },
+    {
+      "contestId": 1945,
+      "contestName": "Codeforces Round 934 (Div. 2)",
+      "startedAt": 1774103700,
+      "ratingBefore": 1360,
+      "ratingAfter": 1402,
+      "ratingDelta": 42,
+      "rank": 4990,
+      "problemsAttempted": 5,
+      "problemsSolved": 4,
+      "wastedSubmissions": 7,
+      "abandonedCount": 1,
+      "solveOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 20.0,
+        "B": 8.0,
+        "C": 2.0,
+        "D": 69.0,
+        "E": 38.0
+      },
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "MEMORY_BLOWUP",
+        "GIVE_UP_ABANDONED",
+        "RUNTIME_INDEX_ERROR",
+        "PATCH_LOOP"
+      ]
+    },
+    {
+      "contestId": 1938,
+      "contestName": "Codeforces Round 929 (Div. 2)",
+      "startedAt": 1771079700,
+      "ratingBefore": 1388,
+      "ratingAfter": 1360,
+      "ratingDelta": -28,
+      "rank": 7180,
+      "problemsAttempted": 4,
+      "problemsSolved": 2,
+      "wastedSubmissions": 3,
+      "abandonedCount": 2,
+      "solveOrder": [
+        "A",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "C"
+      ],
+      "outOfOrder": false,
+      "minutesPerProblem": {
+        "A": 2.0,
+        "B": 16.0,
+        "C": 30.0,
+        "D": 57.0
+      },
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "MISREAD_STATEMENT",
+        "GIVE_UP_ABANDONED",
+        "EDGE_CASE_BOUNDARY"
+      ]
+    },
+    {
+      "contestId": 1930,
+      "contestName": "Educational Codeforces Round 161 (Div. 2)",
+      "startedAt": 1768660500,
+      "ratingBefore": 1341,
+      "ratingAfter": 1388,
+      "ratingDelta": 47,
+      "rank": 5310,
+      "problemsAttempted": 4,
+      "problemsSolved": 4,
+      "wastedSubmissions": 3,
+      "abandonedCount": 0,
+      "solveOrder": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outOfOrder": true,
+      "minutesPerProblem": {
+        "A": 8.0,
+        "B": 9.0,
+        "C": 28.0,
+        "D": 37.0
+      },
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION",
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "contestId": 1922,
+      "contestName": "Codeforces Round 921 (Div. 2)",
+      "startedAt": 1765636500,
+      "ratingBefore": 1289,
+      "ratingAfter": 1341,
+      "ratingDelta": 52,
+      "rank": 6420,
+      "problemsAttempted": 4,
+      "problemsSolved": 4,
+      "wastedSubmissions": 5,
+      "abandonedCount": 0,
+      "solveOrder": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "expectedOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outOfOrder": true,
+      "minutesPerProblem": {
+        "A": 8.0,
+        "B": 10.0,
+        "C": 45.0,
+        "D": 32.0
+      },
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "MISREAD_STATEMENT",
+        "SLOW_IMPLEMENTATION",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE"
+      ]
+    }
+  ]
+}

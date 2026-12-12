@@ -1,0 +1,251 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "headline": "Misread the statement on dp problems is your most expensive habit — 31 wasted submissions across 14 problems",
+  "findings": [
+    {
+      "id": "f1",
+      "title": "Misread the statement keeps costing you dp problems",
+      "severity": "high",
+      "confidence": 0.93,
+      "statistic": "14 chains tagged misread the statement on dp problems across 14 problems, costing 31 wasted submissions",
+      "evidence": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1945/submission/290112598"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        }
+      ],
+      "objective": "Before you submit, restate the binding constraint in one line in a comment",
+      "relatedTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "id": "f2",
+      "title": "Too slow for the constraints keeps costing you data structures problems",
+      "severity": "medium",
+      "confidence": 0.53,
+      "statistic": "8 chains tagged too slow for the constraints on data structures problems across 8 problems, costing 16 wasted submissions",
+      "evidence": [
+        {
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED"
+          ],
+          "url": "https://codeforces.com/contest/1979/submission/290155999"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        },
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        }
+      ],
+      "objective": "Compute the worst-case operation count from n before you start typing",
+      "relatedTags": [
+        "COMPLEXITY_TLE"
+      ]
+    },
+    {
+      "id": "f3",
+      "title": "Wrong approach, not a bug keeps costing you greedy problems",
+      "severity": "medium",
+      "confidence": 0.4,
+      "statistic": "6 chains tagged wrong approach, not a bug on greedy problems across 6 problems, costing 13 wasted submissions",
+      "evidence": [
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        },
+        {
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1922/submission/290101015"
+        },
+        {
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "TIME_LIMIT_EXCEEDED",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1998/submission/290146233"
+        }
+      ],
+      "objective": "Write the intended complexity on paper before implementing",
+      "relatedTags": [
+        "WRONG_ALGORITHM_CHOICE"
+      ]
+    },
+    {
+      "id": "f4",
+      "title": "Your success rate falls off a cliff at 1600-1799",
+      "severity": "high",
+      "confidence": 1.0,
+      "statistic": "You solve 84% of 1400-1599 problems but only 50% at 1600-1799, on 18 attempts",
+      "evidence": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "verdictSequence": [
+            "WRONG_ANSWER",
+            "RUNTIME_ERROR",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1945/submission/290112598"
+        }
+      ],
+      "objective": "Spend the next two weeks solving only 1600-1799 problems, one a day, with no time limit",
+      "relatedTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "id": "f5",
+      "title": "Late-contest submissions are your least accurate",
+      "severity": "medium",
+      "confidence": 1.0,
+      "statistic": "First-attempt accuracy is 70% in the first 30 minutes and 0% after 90 min, across 21 submissions",
+      "evidence": [
+        {
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1992/submission/290142711"
+        },
+        {
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "verdictSequence": [
+            "MEMORY_LIMIT_EXCEEDED",
+            "MEMORY_LIMIT_EXCEEDED",
+            "IDLENESS_LIMIT_EXCEEDED"
+          ],
+          "url": "https://codeforces.com/contest/1944/submission/290151706"
+        }
+      ],
+      "objective": "In the last 30 minutes, read the statement twice before writing any code",
+      "relatedTags": [
+        "MEMORY_BLOWUP"
+      ]
+    },
+    {
+      "id": "f6",
+      "title": "Too slow for the constraints has not improved in 9 months",
+      "severity": "medium",
+      "confidence": 1.0,
+      "statistic": "Too slow for the constraints appears in 9 of 13 months of history, with no downward trend",
+      "evidence": [
+        {
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED",
+            "TIME_LIMIT_EXCEEDED"
+          ],
+          "url": "https://codeforces.com/contest/1979/submission/290155999"
+        },
+        {
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "verdictSequence": [
+            "TIME_LIMIT_EXCEEDED",
+            "WRONG_ANSWER",
+            "WRONG_ANSWER",
+            "OK"
+          ],
+          "url": "https://codeforces.com/contest/1952/submission/290118454"
+        }
+      ],
+      "objective": "Pick this one weakness and drill it exclusively for a week",
+      "relatedTags": [
+        "COMPLEXITY_TLE"
+      ]
+    }
+  ]
+}

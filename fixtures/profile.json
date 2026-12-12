@@ -1,0 +1,125 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "rank": "specialist",
+  "rating": 1512,
+  "maxRating": 1534,
+  "maxRank": "specialist",
+  "avatar": "https://userpic.codeforces.org/no-avatar.jpg",
+  "country": "India",
+  "organization": "KIIT",
+  "registeredAt": 1704067200,
+  "ratingHistory": [
+    {
+      "contestId": 1922,
+      "contestName": "Codeforces Round 921 (Div. 2)",
+      "rank": 6420,
+      "ratingUpdateTimeSeconds": 1765645500,
+      "oldRating": 1289,
+      "newRating": 1341
+    },
+    {
+      "contestId": 1930,
+      "contestName": "Educational Codeforces Round 161 (Div. 2)",
+      "rank": 5310,
+      "ratingUpdateTimeSeconds": 1768669500,
+      "oldRating": 1341,
+      "newRating": 1388
+    },
+    {
+      "contestId": 1938,
+      "contestName": "Codeforces Round 929 (Div. 2)",
+      "rank": 7180,
+      "ratingUpdateTimeSeconds": 1771088700,
+      "oldRating": 1388,
+      "newRating": 1360
+    },
+    {
+      "contestId": 1945,
+      "contestName": "Codeforces Round 934 (Div. 2)",
+      "rank": 4990,
+      "ratingUpdateTimeSeconds": 1774112700,
+      "oldRating": 1360,
+      "newRating": 1402
+    },
+    {
+      "contestId": 1952,
+      "contestName": "Educational Codeforces Round 165 (Div. 2)",
+      "rank": 6650,
+      "ratingUpdateTimeSeconds": 1775927100,
+      "oldRating": 1402,
+      "newRating": 1377
+    },
+    {
+      "contestId": 1961,
+      "contestName": "Codeforces Round 942 (Div. 2)",
+      "rank": 5120,
+      "ratingUpdateTimeSeconds": 1778346300,
+      "oldRating": 1377,
+      "newRating": 1448
+    },
+    {
+      "contestId": 1967,
+      "contestName": "Educational Codeforces Round 168 (Div. 2)",
+      "rank": 4380,
+      "ratingUpdateTimeSeconds": 1780765500,
+      "oldRating": 1448,
+      "newRating": 1489
+    },
+    {
+      "contestId": 1972,
+      "contestName": "Codeforces Round 949 (Div. 2)",
+      "rank": 6210,
+      "ratingUpdateTimeSeconds": 1783184700,
+      "oldRating": 1489,
+      "newRating": 1461
+    },
+    {
+      "contestId": 1976,
+      "contestName": "Codeforces Round 952 (Div. 2)",
+      "rank": 3980,
+      "ratingUpdateTimeSeconds": 1784999100,
+      "oldRating": 1461,
+      "newRating": 1503
+    },
+    {
+      "contestId": 1981,
+      "contestName": "Educational Codeforces Round 171 (Div. 2)",
+      "rank": 5890,
+      "ratingUpdateTimeSeconds": 1788627900,
+      "oldRating": 1503,
+      "newRating": 1472
+    },
+    {
+      "contestId": 1987,
+      "contestName": "Codeforces Round 958 (Div. 2)",
+      "rank": 3410,
+      "ratingUpdateTimeSeconds": 1791651900,
+      "oldRating": 1472,
+      "newRating": 1534
+    },
+    {
+      "contestId": 1992,
+      "contestName": "Codeforces Round 961 (Div. 2)",
+      "rank": 6730,
+      "ratingUpdateTimeSeconds": 1794675900,
+      "oldRating": 1534,
+      "newRating": 1490
+    },
+    {
+      "contestId": 1998,
+      "contestName": "Codeforces Round 965 (Div. 2)",
+      "rank": 4210,
+      "ratingUpdateTimeSeconds": 1796490300,
+      "oldRating": 1490,
+      "newRating": 1512
+    }
+  ],
+  "totalSubmissions": 124,
+  "problemsAttempted": 68,
+  "problemsSolved": 50,
+  "wastedSubmissions": 74,
+  "overallAccuracy": 0.403,
+  "firstAttemptAccuracy": 0.412,
+  "contestCount": 13
+}

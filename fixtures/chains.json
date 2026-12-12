@@ -1,0 +1,5043 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "chains": [
+    {
+      "key": "1998D:CONTESTANT",
+      "problemKey": "1998D",
+      "problemName": "Interval DP",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1998,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290147930,
+          "handle": "arjun_k",
+          "createdAt": 1796488860,
+          "relativeTimeSeconds": 7560,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "D",
+          "problemKey": "1998D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 9,
+          "timeConsumedMillis": 478,
+          "memoryConsumedBytes": 264241152
+        },
+        {
+          "id": 290148527,
+          "handle": "arjun_k",
+          "createdAt": 1796489520,
+          "relativeTimeSeconds": 8220,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "D",
+          "problemKey": "1998D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 47,
+          "timeConsumedMillis": 157,
+          "memoryConsumedBytes": 39845888
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "MEMORY_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1796488860,
+      "solvedAt": 1796489520,
+      "timeToSolveSeconds": 660,
+      "firstAttemptRelativeSeconds": 7560,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "MEMORY_BLOWUP"
+      ]
+    },
+    {
+      "key": "1998B:CONTESTANT",
+      "problemKey": "1998B",
+      "problemName": "Coin Rows",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1998,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290145808,
+          "handle": "arjun_k",
+          "createdAt": 1796485980,
+          "relativeTimeSeconds": 4680,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "B",
+          "problemKey": "1998B",
+          "problemName": "Coin Rows",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 28,
+          "timeConsumedMillis": 674,
+          "memoryConsumedBytes": 22020096
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1796485980,
+      "solvedAt": 1796485980,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 4680,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1998C:CONTESTANT",
+      "problemKey": "1998C",
+      "problemName": "Make It Equal",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1998,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290146233,
+          "handle": "arjun_k",
+          "createdAt": 1796484780,
+          "relativeTimeSeconds": 3480,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "C",
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 276,
+          "memoryConsumedBytes": 25165824
+        },
+        {
+          "id": 290146785,
+          "handle": "arjun_k",
+          "createdAt": 1796485800,
+          "relativeTimeSeconds": 4500,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "C",
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 28,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 19922944
+        },
+        {
+          "id": 290147230,
+          "handle": "arjun_k",
+          "createdAt": 1796486340,
+          "relativeTimeSeconds": 5040,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "C",
+          "problemKey": "1998C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 50,
+          "timeConsumedMillis": 585,
+          "memoryConsumedBytes": 29360128
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1796484780,
+      "solvedAt": 1796486340,
+      "timeToSolveSeconds": 1560,
+      "firstAttemptRelativeSeconds": 3480,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1998A:CONTESTANT",
+      "problemKey": "1998A",
+      "problemName": "Minimal Moves",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1998,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290144901,
+          "handle": "arjun_k",
+          "createdAt": 1796484420,
+          "relativeTimeSeconds": 3120,
+          "inContest": true,
+          "contestId": 1998,
+          "problemIndex": "A",
+          "problemKey": "1998A",
+          "problemName": "Minimal Moves",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 33,
+          "timeConsumedMillis": 97,
+          "memoryConsumedBytes": 6291456
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1796484420,
+      "solvedAt": 1796484420,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 3120,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1995C:PRACTICE",
+      "problemKey": "1995C",
+      "problemName": "Segment Split",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1995,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290159155,
+          "handle": "arjun_k",
+          "createdAt": 1795728240,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1995,
+          "problemIndex": "C",
+          "problemKey": "1995C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 27,
+          "timeConsumedMillis": 96,
+          "memoryConsumedBytes": 13631488
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1795728240,
+      "solvedAt": 1795728240,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1992D:CONTESTANT",
+      "problemKey": "1992D",
+      "problemName": "Tree Colouring",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1992,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290142711,
+          "handle": "arjun_k",
+          "createdAt": 1794670800,
+          "relativeTimeSeconds": 3900,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "D",
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 11,
+          "timeConsumedMillis": 81,
+          "memoryConsumedBytes": 250609664
+        },
+        {
+          "id": 290142926,
+          "handle": "arjun_k",
+          "createdAt": 1794671520,
+          "relativeTimeSeconds": 4620,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "D",
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 453,
+          "memoryConsumedBytes": 41943040
+        },
+        {
+          "id": 290143350,
+          "handle": "arjun_k",
+          "createdAt": 1794672600,
+          "relativeTimeSeconds": 5700,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "D",
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 67,
+          "memoryConsumedBytes": 6291456
+        },
+        {
+          "id": 290143742,
+          "handle": "arjun_k",
+          "createdAt": 1794673560,
+          "relativeTimeSeconds": 6660,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "D",
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 461,
+          "memoryConsumedBytes": 12582912
+        },
+        {
+          "id": 290144202,
+          "handle": "arjun_k",
+          "createdAt": 1794674400,
+          "relativeTimeSeconds": 7500,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "D",
+          "problemKey": "1992D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 32,
+          "timeConsumedMillis": 397,
+          "memoryConsumedBytes": 31457280
+        }
+      ],
+      "attemptCount": 5,
+      "solved": true,
+      "attemptsToSolve": 5,
+      "wastedSubmissions": 4,
+      "verdictSequence": [
+        "MEMORY_LIMIT_EXCEEDED",
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1794670800,
+      "solvedAt": 1794674400,
+      "timeToSolveSeconds": 3600,
+      "firstAttemptRelativeSeconds": 3900,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "MISREAD_STATEMENT",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1992B:CONTESTANT",
+      "problemKey": "1992B",
+      "problemName": "Sorted Walk",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1992,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290141221,
+          "handle": "arjun_k",
+          "createdAt": 1794668940,
+          "relativeTimeSeconds": 2040,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "B",
+          "problemKey": "1992B",
+          "problemName": "Sorted Walk",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 43,
+          "timeConsumedMillis": 251,
+          "memoryConsumedBytes": 35651584
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1794668940,
+      "solvedAt": 1794668940,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 2040,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1992C:CONTESTANT",
+      "problemKey": "1992C",
+      "problemName": "Queries on a Permutation",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1992,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290142055,
+          "handle": "arjun_k",
+          "createdAt": 1794668520,
+          "relativeTimeSeconds": 1620,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "C",
+          "problemKey": "1992C",
+          "problemName": "Queries on a Permutation",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 14,
+          "timeConsumedMillis": 159,
+          "memoryConsumedBytes": 35651584
+        },
+        {
+          "id": 290142315,
+          "handle": "arjun_k",
+          "createdAt": 1794669240,
+          "relativeTimeSeconds": 2340,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "C",
+          "problemKey": "1992C",
+          "problemName": "Queries on a Permutation",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 5,
+          "timeConsumedMillis": 347,
+          "memoryConsumedBytes": 24117248
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1794668520,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 1620,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "OVERFLOW_SUSPECTED",
+        "EDGE_CASE_BOUNDARY",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1992A:CONTESTANT",
+      "problemKey": "1992A",
+      "problemName": "Lucky Digits",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1992,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290140969,
+          "handle": "arjun_k",
+          "createdAt": 1794668040,
+          "relativeTimeSeconds": 1140,
+          "inContest": true,
+          "contestId": 1992,
+          "problemIndex": "A",
+          "problemKey": "1992A",
+          "problemName": "Lucky Digits",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 13,
+          "timeConsumedMillis": 383,
+          "memoryConsumedBytes": 8388608
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1794668040,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 1140,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1990D:PRACTICE",
+      "problemKey": "1990D",
+      "problemName": "Paths in a Grid",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1990,
+      "problemIndex": "D",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290158135,
+          "handle": "arjun_k",
+          "createdAt": 1793299680,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1990,
+          "problemIndex": "D",
+          "problemKey": "1990D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 9,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 12582912
+        },
+        {
+          "id": 290158697,
+          "handle": "arjun_k",
+          "createdAt": 1793300220,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1990,
+          "problemIndex": "D",
+          "problemKey": "1990D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 9,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 12582912
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1793299680,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1987E:CONTESTANT",
+      "problemKey": "1987E",
+      "problemName": "Graph Rebuild",
+      "problemRating": 1900,
+      "tags": [
+        "graphs",
+        "dp",
+        "number theory"
+      ],
+      "contestId": 1987,
+      "problemIndex": "E",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290140192,
+          "handle": "arjun_k",
+          "createdAt": 1791648360,
+          "relativeTimeSeconds": 5460,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "E",
+          "problemKey": "1987E",
+          "problemName": "Graph Rebuild",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 492,
+          "memoryConsumedBytes": 37748736
+        },
+        {
+          "id": 290140533,
+          "handle": "arjun_k",
+          "createdAt": 1791649140,
+          "relativeTimeSeconds": 6240,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "E",
+          "problemKey": "1987E",
+          "problemName": "Graph Rebuild",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "RUNTIME_ERROR",
+          "passedTestCount": 6,
+          "timeConsumedMillis": 102,
+          "memoryConsumedBytes": 39845888
+        },
+        {
+          "id": 290140687,
+          "handle": "arjun_k",
+          "createdAt": 1791649920,
+          "relativeTimeSeconds": 7020,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "E",
+          "problemKey": "1987E",
+          "problemName": "Graph Rebuild",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 38,
+          "timeConsumedMillis": 484,
+          "memoryConsumedBytes": 7340032
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "RUNTIME_ERROR",
+        "OK"
+      ],
+      "firstAttemptAt": 1791648360,
+      "solvedAt": 1791649920,
+      "timeToSolveSeconds": 1560,
+      "firstAttemptRelativeSeconds": 5460,
+      "solveOrderInContest": 5,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "RUNTIME_INDEX_ERROR"
+      ]
+    },
+    {
+      "key": "1987D:CONTESTANT",
+      "problemKey": "1987D",
+      "problemName": "Partition Game",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1987,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290138810,
+          "handle": "arjun_k",
+          "createdAt": 1791647460,
+          "relativeTimeSeconds": 4560,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "D",
+          "problemKey": "1987D",
+          "problemName": "Partition Game",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 94,
+          "memoryConsumedBytes": 22020096
+        },
+        {
+          "id": 290139614,
+          "handle": "arjun_k",
+          "createdAt": 1791648360,
+          "relativeTimeSeconds": 5460,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "D",
+          "problemKey": "1987D",
+          "problemName": "Partition Game",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 596,
+          "memoryConsumedBytes": 19922944
+        },
+        {
+          "id": 290139763,
+          "handle": "arjun_k",
+          "createdAt": 1791648840,
+          "relativeTimeSeconds": 5940,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "D",
+          "problemKey": "1987D",
+          "problemName": "Partition Game",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 50,
+          "timeConsumedMillis": 77,
+          "memoryConsumedBytes": 35651584
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1791647460,
+      "solvedAt": 1791648840,
+      "timeToSolveSeconds": 1380,
+      "firstAttemptRelativeSeconds": 4560,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "key": "1987C:CONTESTANT",
+      "problemKey": "1987C",
+      "problemName": "Segment Split",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1987,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290137513,
+          "handle": "arjun_k",
+          "createdAt": 1791645600,
+          "relativeTimeSeconds": 2700,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "C",
+          "problemKey": "1987C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 21,
+          "timeConsumedMillis": 563,
+          "memoryConsumedBytes": 33554432
+        },
+        {
+          "id": 290138413,
+          "handle": "arjun_k",
+          "createdAt": 1791646020,
+          "relativeTimeSeconds": 3120,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "C",
+          "problemKey": "1987C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 23,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 7340032
+        },
+        {
+          "id": 290138626,
+          "handle": "arjun_k",
+          "createdAt": 1791646620,
+          "relativeTimeSeconds": 3720,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "C",
+          "problemKey": "1987C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 36,
+          "timeConsumedMillis": 255,
+          "memoryConsumedBytes": 16777216
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1791645600,
+      "solvedAt": 1791646620,
+      "timeToSolveSeconds": 1020,
+      "firstAttemptRelativeSeconds": 2700,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "OVERFLOW_SUSPECTED",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE"
+      ]
+    },
+    {
+      "key": "1987A:CONTESTANT",
+      "problemKey": "1987A",
+      "problemName": "Alternating Tiles",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1987,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290136783,
+          "handle": "arjun_k",
+          "createdAt": 1791644220,
+          "relativeTimeSeconds": 1320,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "A",
+          "problemKey": "1987A",
+          "problemName": "Alternating Tiles",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 34,
+          "timeConsumedMillis": 102,
+          "memoryConsumedBytes": 4194304
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1791644220,
+      "solvedAt": 1791644220,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1320,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1987B:CONTESTANT",
+      "problemKey": "1987B",
+      "problemName": "Maximum Mex",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1987,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290137305,
+          "handle": "arjun_k",
+          "createdAt": 1791643560,
+          "relativeTimeSeconds": 660,
+          "inContest": true,
+          "contestId": 1987,
+          "problemIndex": "B",
+          "problemKey": "1987B",
+          "problemName": "Maximum Mex",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 48,
+          "timeConsumedMillis": 586,
+          "memoryConsumedBytes": 6291456
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1791643560,
+      "solvedAt": 1791643560,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 660,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1984C:PRACTICE",
+      "problemKey": "1984C",
+      "problemName": "Binary Hunt",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1984,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290157596,
+          "handle": "arjun_k",
+          "createdAt": 1790109660,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1984,
+          "problemIndex": "C",
+          "problemKey": "1984C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 59,
+          "timeConsumedMillis": 522,
+          "memoryConsumedBytes": 14680064
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1790109660,
+      "solvedAt": 1790109660,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1981D:CONTESTANT",
+      "problemKey": "1981D",
+      "problemName": "Paths in a Grid",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1981,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290135658,
+          "handle": "arjun_k",
+          "createdAt": 1788622740,
+          "relativeTimeSeconds": 3840,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "D",
+          "problemKey": "1981D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 30,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 12582912
+        },
+        {
+          "id": 290135937,
+          "handle": "arjun_k",
+          "createdAt": 1788623580,
+          "relativeTimeSeconds": 4680,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "D",
+          "problemKey": "1981D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 24,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 36700160
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1788622740,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 3840,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1981B:CONTESTANT",
+      "problemKey": "1981B",
+      "problemName": "Painting Fences",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1981,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290134384,
+          "handle": "arjun_k",
+          "createdAt": 1788621120,
+          "relativeTimeSeconds": 2220,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "B",
+          "problemKey": "1981B",
+          "problemName": "Painting Fences",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 25,
+          "timeConsumedMillis": 285,
+          "memoryConsumedBytes": 8388608
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1788621120,
+      "solvedAt": 1788621120,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 2220,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1981C:CONTESTANT",
+      "problemKey": "1981C",
+      "problemName": "Binary Hunt",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1981,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290134607,
+          "handle": "arjun_k",
+          "createdAt": 1788620880,
+          "relativeTimeSeconds": 1980,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "C",
+          "problemKey": "1981C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 21,
+          "timeConsumedMillis": 173,
+          "memoryConsumedBytes": 17825792
+        },
+        {
+          "id": 290135477,
+          "handle": "arjun_k",
+          "createdAt": 1788621840,
+          "relativeTimeSeconds": 2940,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "C",
+          "problemKey": "1981C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 58,
+          "timeConsumedMillis": 413,
+          "memoryConsumedBytes": 24117248
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1788620880,
+      "solvedAt": 1788621840,
+      "timeToSolveSeconds": 960,
+      "firstAttemptRelativeSeconds": 1980,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "OVERFLOW_SUSPECTED"
+      ]
+    },
+    {
+      "key": "1981A:CONTESTANT",
+      "problemKey": "1981A",
+      "problemName": "Two Sticks",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1981,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290134242,
+          "handle": "arjun_k",
+          "createdAt": 1788619560,
+          "relativeTimeSeconds": 660,
+          "inContest": true,
+          "contestId": 1981,
+          "problemIndex": "A",
+          "problemKey": "1981A",
+          "problemName": "Two Sticks",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 25,
+          "timeConsumedMillis": 501,
+          "memoryConsumedBytes": 20971520
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1788619560,
+      "solvedAt": 1788619560,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 660,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1979D:PRACTICE",
+      "problemKey": "1979D",
+      "problemName": "Subsequence Counting",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1979,
+      "problemIndex": "D",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290155999,
+          "handle": "arjun_k",
+          "createdAt": 1787861040,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1979,
+          "problemIndex": "D",
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 29,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 30408704
+        },
+        {
+          "id": 290156892,
+          "handle": "arjun_k",
+          "createdAt": 1787861220,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1979,
+          "problemIndex": "D",
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 24,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 22020096
+        },
+        {
+          "id": 290157348,
+          "handle": "arjun_k",
+          "createdAt": 1787861340,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1979,
+          "problemIndex": "D",
+          "problemKey": "1979D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 14,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 15728640
+        }
+      ],
+      "attemptCount": 3,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 3,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "TIME_LIMIT_EXCEEDED",
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1787861040,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "PATCH_LOOP",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1974E:PRACTICE",
+      "problemKey": "1974E",
+      "problemName": "Matching Pairs",
+      "problemRating": 1900,
+      "tags": [
+        "graphs",
+        "dp",
+        "number theory"
+      ],
+      "contestId": 1974,
+      "problemIndex": "E",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290155491,
+          "handle": "arjun_k",
+          "createdAt": 1785705420,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1974,
+          "problemIndex": "E",
+          "problemKey": "1974E",
+          "problemName": "Matching Pairs",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 16,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 30408704
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1785705420,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1976C:CONTESTANT",
+      "problemKey": "1976C",
+      "problemName": "Perform Operations to Maximize Score",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1976,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290131805,
+          "handle": "arjun_k",
+          "createdAt": 1784994660,
+          "relativeTimeSeconds": 4560,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "C",
+          "problemKey": "1976C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 29,
+          "memoryConsumedBytes": 26214400
+        },
+        {
+          "id": 290132383,
+          "handle": "arjun_k",
+          "createdAt": 1784995080,
+          "relativeTimeSeconds": 4980,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "C",
+          "problemKey": "1976C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 13,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 19922944
+        },
+        {
+          "id": 290132606,
+          "handle": "arjun_k",
+          "createdAt": 1784995440,
+          "relativeTimeSeconds": 5340,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "C",
+          "problemKey": "1976C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 44,
+          "timeConsumedMillis": 533,
+          "memoryConsumedBytes": 22020096
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1784994660,
+      "solvedAt": 1784995440,
+      "timeToSolveSeconds": 780,
+      "firstAttemptRelativeSeconds": 4560,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE"
+      ]
+    },
+    {
+      "key": "1976D:CONTESTANT",
+      "problemKey": "1976D",
+      "problemName": "Subsequence Counting",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1976,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290133018,
+          "handle": "arjun_k",
+          "createdAt": 1784993400,
+          "relativeTimeSeconds": 3300,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "D",
+          "problemKey": "1976D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 18,
+          "memoryConsumedBytes": 13631488
+        },
+        {
+          "id": 290133715,
+          "handle": "arjun_k",
+          "createdAt": 1784994000,
+          "relativeTimeSeconds": 3900,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "D",
+          "problemKey": "1976D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 265,
+          "memoryConsumedBytes": 25165824
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1784993400,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 3300,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1976B:CONTESTANT",
+      "problemKey": "1976B",
+      "problemName": "Balanced Brackets",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1976,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290131613,
+          "handle": "arjun_k",
+          "createdAt": 1784993220,
+          "relativeTimeSeconds": 3120,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "B",
+          "problemKey": "1976B",
+          "problemName": "Balanced Brackets",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 39,
+          "timeConsumedMillis": 235,
+          "memoryConsumedBytes": 17825792
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1784993220,
+      "solvedAt": 1784993220,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 3120,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1976A:CONTESTANT",
+      "problemKey": "1976A",
+      "problemName": "Sum of Pairs",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1976,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290130958,
+          "handle": "arjun_k",
+          "createdAt": 1784991900,
+          "relativeTimeSeconds": 1800,
+          "inContest": true,
+          "contestId": 1976,
+          "problemIndex": "A",
+          "problemKey": "1976A",
+          "problemName": "Sum of Pairs",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 26,
+          "timeConsumedMillis": 689,
+          "memoryConsumedBytes": 31457280
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1784991900,
+      "solvedAt": 1784991900,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1800,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1970C:PRACTICE",
+      "problemKey": "1970C",
+      "problemName": "Perform Operations to Maximize Score",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1970,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290154574,
+          "handle": "arjun_k",
+          "createdAt": 1784055120,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1970,
+          "problemIndex": "C",
+          "problemKey": "1970C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 24,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 18874368
+        },
+        {
+          "id": 290155271,
+          "handle": "arjun_k",
+          "createdAt": 1784055660,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1970,
+          "problemIndex": "C",
+          "problemKey": "1970C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 35,
+          "timeConsumedMillis": 44,
+          "memoryConsumedBytes": 30408704
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1784055120,
+      "solvedAt": 1784055660,
+      "timeToSolveSeconds": 540,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": [
+        "COMPLEXITY_TLE"
+      ]
+    },
+    {
+      "key": "1972C:CONTESTANT",
+      "problemKey": "1972C",
+      "problemName": "Bitwise Ladder",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1972,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290128741,
+          "handle": "arjun_k",
+          "createdAt": 1783180020,
+          "relativeTimeSeconds": 4320,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "C",
+          "problemKey": "1972C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 127,
+          "memoryConsumedBytes": 11534336
+        },
+        {
+          "id": 290129146,
+          "handle": "arjun_k",
+          "createdAt": 1783180500,
+          "relativeTimeSeconds": 4800,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "C",
+          "problemKey": "1972C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 23,
+          "timeConsumedMillis": 200,
+          "memoryConsumedBytes": 15728640
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1783180020,
+      "solvedAt": 1783180500,
+      "timeToSolveSeconds": 480,
+      "firstAttemptRelativeSeconds": 4320,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "key": "1972D:CONTESTANT",
+      "problemKey": "1972D",
+      "problemName": "Minimum Cost Flowers",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1972,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290129971,
+          "handle": "arjun_k",
+          "createdAt": 1783178940,
+          "relativeTimeSeconds": 3240,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "D",
+          "problemKey": "1972D",
+          "problemName": "Minimum Cost Flowers",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 13,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 36700160
+        },
+        {
+          "id": 290130364,
+          "handle": "arjun_k",
+          "createdAt": 1783179540,
+          "relativeTimeSeconds": 3840,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "D",
+          "problemKey": "1972D",
+          "problemName": "Minimum Cost Flowers",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 30,
+          "memoryConsumedBytes": 4194304
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1783178940,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 3240,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "MISREAD_STATEMENT",
+        "WRONG_ALGORITHM_CHOICE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1972B:CONTESTANT",
+      "problemKey": "1972B",
+      "problemName": "Tree Watering",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1972,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290128133,
+          "handle": "arjun_k",
+          "createdAt": 1783177200,
+          "relativeTimeSeconds": 1500,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "B",
+          "problemKey": "1972B",
+          "problemName": "Tree Watering",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 290,
+          "memoryConsumedBytes": 6291456
+        },
+        {
+          "id": 290128355,
+          "handle": "arjun_k",
+          "createdAt": 1783177560,
+          "relativeTimeSeconds": 1860,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "B",
+          "problemKey": "1972B",
+          "problemName": "Tree Watering",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 27,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 19922944
+        },
+        {
+          "id": 290128560,
+          "handle": "arjun_k",
+          "createdAt": 1783178100,
+          "relativeTimeSeconds": 2400,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "B",
+          "problemKey": "1972B",
+          "problemName": "Tree Watering",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 36,
+          "timeConsumedMillis": 139,
+          "memoryConsumedBytes": 33554432
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1783177200,
+      "solvedAt": 1783178100,
+      "timeToSolveSeconds": 900,
+      "firstAttemptRelativeSeconds": 1500,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1972A:CONTESTANT",
+      "problemKey": "1972A",
+      "problemName": "Count the Gaps",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1972,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290127023,
+          "handle": "arjun_k",
+          "createdAt": 1783175940,
+          "relativeTimeSeconds": 240,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "A",
+          "problemKey": "1972A",
+          "problemName": "Count the Gaps",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 10,
+          "timeConsumedMillis": 291,
+          "memoryConsumedBytes": 20971520
+        },
+        {
+          "id": 290127292,
+          "handle": "arjun_k",
+          "createdAt": 1783177020,
+          "relativeTimeSeconds": 1320,
+          "inContest": true,
+          "contestId": 1972,
+          "problemIndex": "A",
+          "problemKey": "1972A",
+          "problemName": "Count the Gaps",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 47,
+          "timeConsumedMillis": 279,
+          "memoryConsumedBytes": 29360128
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1783175940,
+      "solvedAt": 1783177020,
+      "timeToSolveSeconds": 1080,
+      "firstAttemptRelativeSeconds": 240,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1964D:PRACTICE",
+      "problemKey": "1964D",
+      "problemName": "Minimum Cost Flowers",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1964,
+      "problemIndex": "D",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290153618,
+          "handle": "arjun_k",
+          "createdAt": 1781814000,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1964,
+          "problemIndex": "D",
+          "problemKey": "1964D",
+          "problemName": "Minimum Cost Flowers",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 10,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 10485760
+        },
+        {
+          "id": 290153951,
+          "handle": "arjun_k",
+          "createdAt": 1781814600,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1964,
+          "problemIndex": "D",
+          "problemKey": "1964D",
+          "problemName": "Minimum Cost Flowers",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 16,
+          "memoryConsumedBytes": 41943040
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1781814000,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "MISREAD_STATEMENT",
+        "WRONG_ALGORITHM_CHOICE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1967D:CONTESTANT",
+      "problemKey": "1967D",
+      "problemName": "Two Arrays",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1967,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290126370,
+          "handle": "arjun_k",
+          "createdAt": 1780760940,
+          "relativeTimeSeconds": 4440,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "D",
+          "problemKey": "1967D",
+          "problemName": "Two Arrays",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 33,
+          "memoryConsumedBytes": 39845888
+        },
+        {
+          "id": 290126846,
+          "handle": "arjun_k",
+          "createdAt": 1780761660,
+          "relativeTimeSeconds": 5160,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "D",
+          "problemKey": "1967D",
+          "problemName": "Two Arrays",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 53,
+          "timeConsumedMillis": 653,
+          "memoryConsumedBytes": 22020096
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1780760940,
+      "solvedAt": 1780761660,
+      "timeToSolveSeconds": 720,
+      "firstAttemptRelativeSeconds": 4440,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "key": "1967C:CONTESTANT",
+      "problemKey": "1967C",
+      "problemName": "Range Median",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1967,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290125462,
+          "handle": "arjun_k",
+          "createdAt": 1780758720,
+          "relativeTimeSeconds": 2220,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "C",
+          "problemKey": "1967C",
+          "problemName": "Range Median",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 422,
+          "memoryConsumedBytes": 11534336
+        },
+        {
+          "id": 290125764,
+          "handle": "arjun_k",
+          "createdAt": 1780759500,
+          "relativeTimeSeconds": 3000,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "C",
+          "problemKey": "1967C",
+          "problemName": "Range Median",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 21,
+          "timeConsumedMillis": 428,
+          "memoryConsumedBytes": 17825792
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1780758720,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 2220,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "OVERFLOW_SUSPECTED",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1967B:CONTESTANT",
+      "problemKey": "1967B",
+      "problemName": "Prefix Puzzle",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1967,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290124847,
+          "handle": "arjun_k",
+          "createdAt": 1780757580,
+          "relativeTimeSeconds": 1080,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "B",
+          "problemKey": "1967B",
+          "problemName": "Prefix Puzzle",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 39,
+          "timeConsumedMillis": 140,
+          "memoryConsumedBytes": 12582912
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1780757580,
+      "solvedAt": 1780757580,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1080,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1967A:CONTESTANT",
+      "problemKey": "1967A",
+      "problemName": "String Shift",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1967,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290124025,
+          "handle": "arjun_k",
+          "createdAt": 1780756740,
+          "relativeTimeSeconds": 240,
+          "inContest": true,
+          "contestId": 1967,
+          "problemIndex": "A",
+          "problemKey": "1967A",
+          "problemName": "String Shift",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 48,
+          "timeConsumedMillis": 338,
+          "memoryConsumedBytes": 7340032
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1780756740,
+      "solvedAt": 1780756740,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 240,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1960C:PRACTICE",
+      "problemKey": "1960C",
+      "problemName": "Bitwise Ladder",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1960,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290153005,
+          "handle": "arjun_k",
+          "createdAt": 1779305520,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1960,
+          "problemIndex": "C",
+          "problemKey": "1960C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "COMPILATION_ERROR",
+          "passedTestCount": 0,
+          "timeConsumedMillis": 579,
+          "memoryConsumedBytes": 33554432
+        },
+        {
+          "id": 290153380,
+          "handle": "arjun_k",
+          "createdAt": 1779306600,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1960,
+          "problemIndex": "C",
+          "problemKey": "1960C",
+          "problemName": "Bitwise Ladder",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 6,
+          "timeConsumedMillis": 326,
+          "memoryConsumedBytes": 11534336
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "COMPILATION_ERROR",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1779305520,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPILE_HASTE",
+        "EDGE_CASE_BOUNDARY",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1961D:CONTESTANT",
+      "problemKey": "1961D",
+      "problemName": "Stack Machine",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1961,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290123487,
+          "handle": "arjun_k",
+          "createdAt": 1778342400,
+          "relativeTimeSeconds": 5100,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "D",
+          "problemKey": "1961D",
+          "problemName": "Stack Machine",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 550,
+          "memoryConsumedBytes": 38797312
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1778342400,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 5100,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1961C:CONTESTANT",
+      "problemKey": "1961C",
+      "problemName": "Candy Boxes",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1961,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290122004,
+          "handle": "arjun_k",
+          "createdAt": 1778341260,
+          "relativeTimeSeconds": 3960,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "C",
+          "problemKey": "1961C",
+          "problemName": "Candy Boxes",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "RUNTIME_ERROR",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 269,
+          "memoryConsumedBytes": 9437184
+        },
+        {
+          "id": 290122660,
+          "handle": "arjun_k",
+          "createdAt": 1778341800,
+          "relativeTimeSeconds": 4500,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "C",
+          "problemKey": "1961C",
+          "problemName": "Candy Boxes",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 590,
+          "memoryConsumedBytes": 9437184
+        },
+        {
+          "id": 290122861,
+          "handle": "arjun_k",
+          "createdAt": 1778342160,
+          "relativeTimeSeconds": 4860,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "C",
+          "problemKey": "1961C",
+          "problemName": "Candy Boxes",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 48,
+          "timeConsumedMillis": 348,
+          "memoryConsumedBytes": 36700160
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "RUNTIME_ERROR",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1778341260,
+      "solvedAt": 1778342160,
+      "timeToSolveSeconds": 900,
+      "firstAttemptRelativeSeconds": 3960,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "RUNTIME_INDEX_ERROR",
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "key": "1961A:CONTESTANT",
+      "problemKey": "1961A",
+      "problemName": "Even Split",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1961,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290120673,
+          "handle": "arjun_k",
+          "createdAt": 1778339640,
+          "relativeTimeSeconds": 2340,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "A",
+          "problemKey": "1961A",
+          "problemName": "Even Split",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 48,
+          "timeConsumedMillis": 202,
+          "memoryConsumedBytes": 3145728
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1778339640,
+      "solvedAt": 1778339640,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 2340,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1961B:CONTESTANT",
+      "problemKey": "1961B",
+      "problemName": "Swap and Sort",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1961,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290121294,
+          "handle": "arjun_k",
+          "createdAt": 1778339460,
+          "relativeTimeSeconds": 2160,
+          "inContest": true,
+          "contestId": 1961,
+          "problemIndex": "B",
+          "problemKey": "1961B",
+          "problemName": "Swap and Sort",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 59,
+          "timeConsumedMillis": 138,
+          "memoryConsumedBytes": 39845888
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1778339460,
+      "solvedAt": 1778339460,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 2160,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1951D:PRACTICE",
+      "problemKey": "1951D",
+      "problemName": "Two Arrays",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1951,
+      "problemIndex": "D",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290152781,
+          "handle": "arjun_k",
+          "createdAt": 1776886800,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1951,
+          "problemIndex": "D",
+          "problemKey": "1951D",
+          "problemName": "Two Arrays",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 29,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 12582912
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1776886800,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1952E:CONTESTANT",
+      "problemKey": "1952E",
+      "problemName": "Number Theory Trip",
+      "problemRating": 1900,
+      "tags": [
+        "graphs",
+        "dp",
+        "number theory"
+      ],
+      "contestId": 1952,
+      "problemIndex": "E",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290120517,
+          "handle": "arjun_k",
+          "createdAt": 1775924460,
+          "relativeTimeSeconds": 6360,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "E",
+          "problemKey": "1952E",
+          "problemName": "Number Theory Trip",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 26,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 33554432
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1775924460,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 6360,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1952C:CONTESTANT",
+      "problemKey": "1952C",
+      "problemName": "Make It Equal",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1952,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290117345,
+          "handle": "arjun_k",
+          "createdAt": 1775922540,
+          "relativeTimeSeconds": 4440,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "C",
+          "problemKey": "1952C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "IDLENESS_LIMIT_EXCEEDED",
+          "passedTestCount": 3,
+          "timeConsumedMillis": 101,
+          "memoryConsumedBytes": 29360128
+        },
+        {
+          "id": 290117644,
+          "handle": "arjun_k",
+          "createdAt": 1775923560,
+          "relativeTimeSeconds": 5460,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "C",
+          "problemKey": "1952C",
+          "problemName": "Make It Equal",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 30,
+          "timeConsumedMillis": 145,
+          "memoryConsumedBytes": 4194304
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "IDLENESS_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1775922540,
+      "solvedAt": 1775923560,
+      "timeToSolveSeconds": 1020,
+      "firstAttemptRelativeSeconds": 4440,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "INTERACTIVE_FLUSH"
+      ]
+    },
+    {
+      "key": "1952D:CONTESTANT",
+      "problemKey": "1952D",
+      "problemName": "Interval DP",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1952,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290118454,
+          "handle": "arjun_k",
+          "createdAt": 1775920860,
+          "relativeTimeSeconds": 2760,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "D",
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 19,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 34603008
+        },
+        {
+          "id": 290118612,
+          "handle": "arjun_k",
+          "createdAt": 1775920980,
+          "relativeTimeSeconds": 2880,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "D",
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 554,
+          "memoryConsumedBytes": 11534336
+        },
+        {
+          "id": 290118965,
+          "handle": "arjun_k",
+          "createdAt": 1775921100,
+          "relativeTimeSeconds": 3000,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "D",
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 314,
+          "memoryConsumedBytes": 15728640
+        },
+        {
+          "id": 290119702,
+          "handle": "arjun_k",
+          "createdAt": 1775921220,
+          "relativeTimeSeconds": 3120,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "D",
+          "problemKey": "1952D",
+          "problemName": "Interval DP",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 40,
+          "timeConsumedMillis": 280,
+          "memoryConsumedBytes": 38797312
+        }
+      ],
+      "attemptCount": 4,
+      "solved": true,
+      "attemptsToSolve": 4,
+      "wastedSubmissions": 3,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1775920860,
+      "solvedAt": 1775921220,
+      "timeToSolveSeconds": 360,
+      "firstAttemptRelativeSeconds": 2760,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "MISREAD_STATEMENT",
+        "WRONG_ALGORITHM_CHOICE",
+        "PATCH_LOOP"
+      ]
+    },
+    {
+      "key": "1952A:CONTESTANT",
+      "problemKey": "1952A",
+      "problemName": "Minimal Moves",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1952,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290116200,
+          "handle": "arjun_k",
+          "createdAt": 1775919300,
+          "relativeTimeSeconds": 1200,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "A",
+          "problemKey": "1952A",
+          "problemName": "Minimal Moves",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 50,
+          "timeConsumedMillis": 683,
+          "memoryConsumedBytes": 26214400
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1775919300,
+      "solvedAt": 1775919300,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1200,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1952B:CONTESTANT",
+      "problemKey": "1952B",
+      "problemName": "Coin Rows",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1952,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290116734,
+          "handle": "arjun_k",
+          "createdAt": 1775918820,
+          "relativeTimeSeconds": 720,
+          "inContest": true,
+          "contestId": 1952,
+          "problemIndex": "B",
+          "problemKey": "1952B",
+          "problemName": "Coin Rows",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 32,
+          "timeConsumedMillis": 504,
+          "memoryConsumedBytes": 14680064
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1775918820,
+      "solvedAt": 1775918820,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 720,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1944E:PRACTICE",
+      "problemKey": "1944E",
+      "problemName": "Digit DP Hard",
+      "problemRating": 1900,
+      "tags": [
+        "graphs",
+        "dp",
+        "number theory"
+      ],
+      "contestId": 1944,
+      "problemIndex": "E",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290151706,
+          "handle": "arjun_k",
+          "createdAt": 1774905180,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1944,
+          "problemIndex": "E",
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 16,
+          "timeConsumedMillis": 471,
+          "memoryConsumedBytes": 256901120
+        },
+        {
+          "id": 290151973,
+          "handle": "arjun_k",
+          "createdAt": 1774905360,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1944,
+          "problemIndex": "E",
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 6,
+          "timeConsumedMillis": 450,
+          "memoryConsumedBytes": 232783872
+        },
+        {
+          "id": 290152110,
+          "handle": "arjun_k",
+          "createdAt": 1774905540,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1944,
+          "problemIndex": "E",
+          "problemKey": "1944E",
+          "problemName": "Digit DP Hard",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "IDLENESS_LIMIT_EXCEEDED",
+          "passedTestCount": 0,
+          "timeConsumedMillis": 415,
+          "memoryConsumedBytes": 35651584
+        }
+      ],
+      "attemptCount": 3,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 3,
+      "verdictSequence": [
+        "MEMORY_LIMIT_EXCEEDED",
+        "MEMORY_LIMIT_EXCEEDED",
+        "IDLENESS_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1774905180,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "INTERACTIVE_FLUSH",
+        "PATCH_LOOP",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1945E:CONTESTANT",
+      "problemKey": "1945E",
+      "problemName": "Shortest Cycle",
+      "problemRating": 1900,
+      "tags": [
+        "graphs",
+        "dp",
+        "number theory"
+      ],
+      "contestId": 1945,
+      "problemIndex": "E",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290115217,
+          "handle": "arjun_k",
+          "createdAt": 1774109400,
+          "relativeTimeSeconds": 5700,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "E",
+          "problemKey": "1945E",
+          "problemName": "Shortest Cycle",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 43,
+          "memoryConsumedBytes": 35651584
+        },
+        {
+          "id": 290115552,
+          "handle": "arjun_k",
+          "createdAt": 1774110480,
+          "relativeTimeSeconds": 6780,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "E",
+          "problemKey": "1945E",
+          "problemName": "Shortest Cycle",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 472,
+          "memoryConsumedBytes": 19922944
+        },
+        {
+          "id": 290116062,
+          "handle": "arjun_k",
+          "createdAt": 1774111560,
+          "relativeTimeSeconds": 7860,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "E",
+          "problemKey": "1945E",
+          "problemName": "Shortest Cycle",
+          "problemRating": 1900,
+          "tags": [
+            "graphs",
+            "dp",
+            "number theory"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 7,
+          "timeConsumedMillis": 240,
+          "memoryConsumedBytes": 254803968
+        }
+      ],
+      "attemptCount": 3,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 3,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "MEMORY_LIMIT_EXCEEDED"
+      ],
+      "firstAttemptAt": 1774109400,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 5700,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "MEMORY_BLOWUP",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1945D:CONTESTANT",
+      "problemKey": "1945D",
+      "problemName": "Tree Colouring",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1945,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290112598,
+          "handle": "arjun_k",
+          "createdAt": 1774108920,
+          "relativeTimeSeconds": 5220,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "D",
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 286,
+          "memoryConsumedBytes": 12582912
+        },
+        {
+          "id": 290113263,
+          "handle": "arjun_k",
+          "createdAt": 1774109100,
+          "relativeTimeSeconds": 5400,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "D",
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "RUNTIME_ERROR",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 225,
+          "memoryConsumedBytes": 13631488
+        },
+        {
+          "id": 290113427,
+          "handle": "arjun_k",
+          "createdAt": 1774109280,
+          "relativeTimeSeconds": 5580,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "D",
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 108,
+          "memoryConsumedBytes": 38797312
+        },
+        {
+          "id": 290113928,
+          "handle": "arjun_k",
+          "createdAt": 1774109460,
+          "relativeTimeSeconds": 5760,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "D",
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 560,
+          "memoryConsumedBytes": 13631488
+        },
+        {
+          "id": 290114716,
+          "handle": "arjun_k",
+          "createdAt": 1774109640,
+          "relativeTimeSeconds": 5940,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "D",
+          "problemKey": "1945D",
+          "problemName": "Tree Colouring",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 34,
+          "timeConsumedMillis": 642,
+          "memoryConsumedBytes": 15728640
+        }
+      ],
+      "attemptCount": 5,
+      "solved": true,
+      "attemptsToSolve": 5,
+      "wastedSubmissions": 4,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "RUNTIME_ERROR",
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1774108920,
+      "solvedAt": 1774109640,
+      "timeToSolveSeconds": 720,
+      "firstAttemptRelativeSeconds": 5220,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT",
+        "RUNTIME_INDEX_ERROR",
+        "PATCH_LOOP"
+      ]
+    },
+    {
+      "key": "1945C:CONTESTANT",
+      "problemKey": "1945C",
+      "problemName": "Queries on a Permutation",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1945,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290112357,
+          "handle": "arjun_k",
+          "createdAt": 1774105500,
+          "relativeTimeSeconds": 1800,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "C",
+          "problemKey": "1945C",
+          "problemName": "Queries on a Permutation",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 58,
+          "timeConsumedMillis": 387,
+          "memoryConsumedBytes": 34603008
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1774105500,
+      "solvedAt": 1774105500,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1800,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1945B:CONTESTANT",
+      "problemKey": "1945B",
+      "problemName": "Sorted Walk",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1945,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290111865,
+          "handle": "arjun_k",
+          "createdAt": 1774105380,
+          "relativeTimeSeconds": 1680,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "B",
+          "problemKey": "1945B",
+          "problemName": "Sorted Walk",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 21,
+          "timeConsumedMillis": 87,
+          "memoryConsumedBytes": 16777216
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1774105380,
+      "solvedAt": 1774105380,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1680,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1945A:CONTESTANT",
+      "problemKey": "1945A",
+      "problemName": "Lucky Digits",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1945,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290111100,
+          "handle": "arjun_k",
+          "createdAt": 1774104900,
+          "relativeTimeSeconds": 1200,
+          "inContest": true,
+          "contestId": 1945,
+          "problemIndex": "A",
+          "problemKey": "1945A",
+          "problemName": "Lucky Digits",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 26,
+          "timeConsumedMillis": 15,
+          "memoryConsumedBytes": 40894464
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1774104900,
+      "solvedAt": 1774104900,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1200,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1936C:PRACTICE",
+      "problemKey": "1936C",
+      "problemName": "Range Median",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1936,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290151160,
+          "handle": "arjun_k",
+          "createdAt": 1771959600,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1936,
+          "problemIndex": "C",
+          "problemKey": "1936C",
+          "problemName": "Range Median",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 43,
+          "timeConsumedMillis": 143,
+          "memoryConsumedBytes": 36700160
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1771959600,
+      "solvedAt": 1771959600,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1938D:CONTESTANT",
+      "problemKey": "1938D",
+      "problemName": "Partition Game",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1938,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290110667,
+          "handle": "arjun_k",
+          "createdAt": 1771085280,
+          "relativeTimeSeconds": 5580,
+          "inContest": true,
+          "contestId": 1938,
+          "problemIndex": "D",
+          "problemKey": "1938D",
+          "problemName": "Partition Game",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "MEMORY_LIMIT_EXCEEDED",
+          "passedTestCount": 18,
+          "timeConsumedMillis": 587,
+          "memoryConsumedBytes": 234881024
+        },
+        {
+          "id": 290110910,
+          "handle": "arjun_k",
+          "createdAt": 1771086000,
+          "relativeTimeSeconds": 6300,
+          "inContest": true,
+          "contestId": 1938,
+          "problemIndex": "D",
+          "problemKey": "1938D",
+          "problemName": "Partition Game",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 2,
+          "timeConsumedMillis": 425,
+          "memoryConsumedBytes": 29360128
+        }
+      ],
+      "attemptCount": 2,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "MEMORY_LIMIT_EXCEEDED",
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1771085280,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 5580,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "MEMORY_BLOWUP",
+        "MISREAD_STATEMENT",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1938C:CONTESTANT",
+      "problemKey": "1938C",
+      "problemName": "Segment Split",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1938,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290110063,
+          "handle": "arjun_k",
+          "createdAt": 1771082580,
+          "relativeTimeSeconds": 2880,
+          "inContest": true,
+          "contestId": 1938,
+          "problemIndex": "C",
+          "problemKey": "1938C",
+          "problemName": "Segment Split",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 59,
+          "timeConsumedMillis": 594,
+          "memoryConsumedBytes": 24117248
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1771082580,
+      "solvedAt": 1771082580,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 2880,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1938A:CONTESTANT",
+      "problemKey": "1938A",
+      "problemName": "Alternating Tiles",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1938,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290109399,
+          "handle": "arjun_k",
+          "createdAt": 1771080780,
+          "relativeTimeSeconds": 1080,
+          "inContest": true,
+          "contestId": 1938,
+          "problemIndex": "A",
+          "problemKey": "1938A",
+          "problemName": "Alternating Tiles",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 46,
+          "timeConsumedMillis": 382,
+          "memoryConsumedBytes": 28311552
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1771080780,
+      "solvedAt": 1771080780,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1080,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1938B:CONTESTANT",
+      "problemKey": "1938B",
+      "problemName": "Maximum Mex",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1938,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290109548,
+          "handle": "arjun_k",
+          "createdAt": 1771080660,
+          "relativeTimeSeconds": 960,
+          "inContest": true,
+          "contestId": 1938,
+          "problemIndex": "B",
+          "problemKey": "1938B",
+          "problemName": "Maximum Mex",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 23,
+          "timeConsumedMillis": 201,
+          "memoryConsumedBytes": 17825792
+        }
+      ],
+      "attemptCount": 1,
+      "solved": false,
+      "attemptsToSolve": null,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER"
+      ],
+      "firstAttemptAt": 1771080660,
+      "solvedAt": null,
+      "timeToSolveSeconds": null,
+      "firstAttemptRelativeSeconds": 960,
+      "solveOrderInContest": null,
+      "abandoned": true,
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "GIVE_UP_ABANDONED"
+      ]
+    },
+    {
+      "key": "1929D:PRACTICE",
+      "problemKey": "1929D",
+      "problemName": "Stack Machine",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1929,
+      "problemIndex": "D",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290149762,
+          "handle": "arjun_k",
+          "createdAt": 1769718120,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1929,
+          "problemIndex": "D",
+          "problemKey": "1929D",
+          "problemName": "Stack Machine",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 21,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 30408704
+        },
+        {
+          "id": 290150435,
+          "handle": "arjun_k",
+          "createdAt": 1769719140,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1929,
+          "problemIndex": "D",
+          "problemKey": "1929D",
+          "problemName": "Stack Machine",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 33,
+          "timeConsumedMillis": 400,
+          "memoryConsumedBytes": 20971520
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1769718120,
+      "solvedAt": 1769719140,
+      "timeToSolveSeconds": 1020,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": [
+        "COMPLEXITY_TLE"
+      ]
+    },
+    {
+      "key": "1930C:CONTESTANT",
+      "problemKey": "1930C",
+      "problemName": "Binary Hunt",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1930,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290106197,
+          "handle": "arjun_k",
+          "createdAt": 1768663080,
+          "relativeTimeSeconds": 2580,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "C",
+          "problemKey": "1930C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 7,
+          "timeConsumedMillis": 77,
+          "memoryConsumedBytes": 8388608
+        },
+        {
+          "id": 290107031,
+          "handle": "arjun_k",
+          "createdAt": 1768664100,
+          "relativeTimeSeconds": 3600,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "C",
+          "problemKey": "1930C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 22,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 40894464
+        },
+        {
+          "id": 290107901,
+          "handle": "arjun_k",
+          "createdAt": 1768664700,
+          "relativeTimeSeconds": 4200,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "C",
+          "problemKey": "1930C",
+          "problemName": "Binary Hunt",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 44,
+          "timeConsumedMillis": 699,
+          "memoryConsumedBytes": 26214400
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "TIME_LIMIT_EXCEEDED",
+        "OK"
+      ],
+      "firstAttemptAt": 1768663080,
+      "solvedAt": 1768664700,
+      "timeToSolveSeconds": 1620,
+      "firstAttemptRelativeSeconds": 2580,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "COMPLEXITY_TLE",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1930D:CONTESTANT",
+      "problemKey": "1930D",
+      "problemName": "Paths in a Grid",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1930,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290108332,
+          "handle": "arjun_k",
+          "createdAt": 1768663020,
+          "relativeTimeSeconds": 2520,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "D",
+          "problemKey": "1930D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 422,
+          "memoryConsumedBytes": 16777216
+        },
+        {
+          "id": 290108977,
+          "handle": "arjun_k",
+          "createdAt": 1768663740,
+          "relativeTimeSeconds": 3240,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "D",
+          "problemKey": "1930D",
+          "problemName": "Paths in a Grid",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 25,
+          "timeConsumedMillis": 185,
+          "memoryConsumedBytes": 32505856
+        }
+      ],
+      "attemptCount": 2,
+      "solved": true,
+      "attemptsToSolve": 2,
+      "wastedSubmissions": 1,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1768663020,
+      "solvedAt": 1768663740,
+      "timeToSolveSeconds": 720,
+      "firstAttemptRelativeSeconds": 2520,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "MISREAD_STATEMENT"
+      ]
+    },
+    {
+      "key": "1930A:CONTESTANT",
+      "problemKey": "1930A",
+      "problemName": "Two Sticks",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1930,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290105076,
+          "handle": "arjun_k",
+          "createdAt": 1768661520,
+          "relativeTimeSeconds": 1020,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "A",
+          "problemKey": "1930A",
+          "problemName": "Two Sticks",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 30,
+          "timeConsumedMillis": 365,
+          "memoryConsumedBytes": 12582912
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1768661520,
+      "solvedAt": 1768661520,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1020,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1930B:CONTESTANT",
+      "problemKey": "1930B",
+      "problemName": "Painting Fences",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1930,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290105784,
+          "handle": "arjun_k",
+          "createdAt": 1768661040,
+          "relativeTimeSeconds": 540,
+          "inContest": true,
+          "contestId": 1930,
+          "problemIndex": "B",
+          "problemKey": "1930B",
+          "problemName": "Painting Fences",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 56,
+          "timeConsumedMillis": 336,
+          "memoryConsumedBytes": 25165824
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1768661040,
+      "solvedAt": 1768661040,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 540,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1921C:PRACTICE",
+      "problemKey": "1921C",
+      "problemName": "Candy Boxes",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1921,
+      "problemIndex": "C",
+      "participantType": "PRACTICE",
+      "inContest": false,
+      "attempts": [
+        {
+          "id": 290149233,
+          "handle": "arjun_k",
+          "createdAt": 1766865120,
+          "relativeTimeSeconds": null,
+          "inContest": false,
+          "contestId": 1921,
+          "problemIndex": "C",
+          "problemKey": "1921C",
+          "problemName": "Candy Boxes",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "PRACTICE",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 25,
+          "timeConsumedMillis": 341,
+          "memoryConsumedBytes": 18874368
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1766865120,
+      "solvedAt": 1766865120,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": null,
+      "solveOrderInContest": null,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1922D:CONTESTANT",
+      "problemKey": "1922D",
+      "problemName": "Subsequence Counting",
+      "problemRating": 1700,
+      "tags": [
+        "dp",
+        "data structures"
+      ],
+      "contestId": 1922,
+      "problemIndex": "D",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290103215,
+          "handle": "arjun_k",
+          "createdAt": 1765639740,
+          "relativeTimeSeconds": 3240,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "D",
+          "problemKey": "1922D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 19,
+          "timeConsumedMillis": 479,
+          "memoryConsumedBytes": 38797312
+        },
+        {
+          "id": 290104067,
+          "handle": "arjun_k",
+          "createdAt": 1765640400,
+          "relativeTimeSeconds": 3900,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "D",
+          "problemKey": "1922D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 98,
+          "memoryConsumedBytes": 14680064
+        },
+        {
+          "id": 290104511,
+          "handle": "arjun_k",
+          "createdAt": 1765641300,
+          "relativeTimeSeconds": 4800,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "D",
+          "problemKey": "1922D",
+          "problemName": "Subsequence Counting",
+          "problemRating": 1700,
+          "tags": [
+            "dp",
+            "data structures"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 53,
+          "timeConsumedMillis": 521,
+          "memoryConsumedBytes": 25165824
+        }
+      ],
+      "attemptCount": 3,
+      "solved": true,
+      "attemptsToSolve": 3,
+      "wastedSubmissions": 2,
+      "verdictSequence": [
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1765639740,
+      "solvedAt": 1765641300,
+      "timeToSolveSeconds": 1560,
+      "firstAttemptRelativeSeconds": 3240,
+      "solveOrderInContest": 4,
+      "abandoned": false,
+      "mistakeTags": [
+        "EDGE_CASE_BOUNDARY",
+        "MISREAD_STATEMENT",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1922C:CONTESTANT",
+      "problemKey": "1922C",
+      "problemName": "Perform Operations to Maximize Score",
+      "problemRating": 1500,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ],
+      "contestId": 1922,
+      "problemIndex": "C",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290101015,
+          "handle": "arjun_k",
+          "createdAt": 1765637760,
+          "relativeTimeSeconds": 1260,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "C",
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "TIME_LIMIT_EXCEEDED",
+          "passedTestCount": 26,
+          "timeConsumedMillis": 1990,
+          "memoryConsumedBytes": 41943040
+        },
+        {
+          "id": 290101199,
+          "handle": "arjun_k",
+          "createdAt": 1765638660,
+          "relativeTimeSeconds": 2160,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "C",
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 9,
+          "timeConsumedMillis": 311,
+          "memoryConsumedBytes": 17825792
+        },
+        {
+          "id": 290101920,
+          "handle": "arjun_k",
+          "createdAt": 1765639380,
+          "relativeTimeSeconds": 2880,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "C",
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "WRONG_ANSWER",
+          "passedTestCount": 1,
+          "timeConsumedMillis": 120,
+          "memoryConsumedBytes": 10485760
+        },
+        {
+          "id": 290102641,
+          "handle": "arjun_k",
+          "createdAt": 1765640280,
+          "relativeTimeSeconds": 3780,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "C",
+          "problemKey": "1922C",
+          "problemName": "Perform Operations to Maximize Score",
+          "problemRating": 1500,
+          "tags": [
+            "binary search",
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 60,
+          "timeConsumedMillis": 207,
+          "memoryConsumedBytes": 27262976
+        }
+      ],
+      "attemptCount": 4,
+      "solved": true,
+      "attemptsToSolve": 4,
+      "wastedSubmissions": 3,
+      "verdictSequence": [
+        "TIME_LIMIT_EXCEEDED",
+        "WRONG_ANSWER",
+        "WRONG_ANSWER",
+        "OK"
+      ],
+      "firstAttemptAt": 1765637760,
+      "solvedAt": 1765640280,
+      "timeToSolveSeconds": 2520,
+      "firstAttemptRelativeSeconds": 1260,
+      "solveOrderInContest": 3,
+      "abandoned": false,
+      "mistakeTags": [
+        "COMPLEXITY_TLE",
+        "EDGE_CASE_BOUNDARY",
+        "MISREAD_STATEMENT",
+        "WRONG_ALGORITHM_CHOICE",
+        "SLOW_IMPLEMENTATION"
+      ]
+    },
+    {
+      "key": "1922A:CONTESTANT",
+      "problemKey": "1922A",
+      "problemName": "Sum of Pairs",
+      "problemRating": 800,
+      "tags": [
+        "implementation",
+        "greedy"
+      ],
+      "contestId": 1922,
+      "problemIndex": "A",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290100234,
+          "handle": "arjun_k",
+          "createdAt": 1765637580,
+          "relativeTimeSeconds": 1080,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "A",
+          "problemKey": "1922A",
+          "problemName": "Sum of Pairs",
+          "problemRating": 800,
+          "tags": [
+            "implementation",
+            "greedy"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 43,
+          "timeConsumedMillis": 611,
+          "memoryConsumedBytes": 6291456
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1765637580,
+      "solvedAt": 1765637580,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 1080,
+      "solveOrderInContest": 2,
+      "abandoned": false,
+      "mistakeTags": []
+    },
+    {
+      "key": "1922B:CONTESTANT",
+      "problemKey": "1922B",
+      "problemName": "Balanced Brackets",
+      "problemRating": 1100,
+      "tags": [
+        "greedy",
+        "math"
+      ],
+      "contestId": 1922,
+      "problemIndex": "B",
+      "participantType": "CONTESTANT",
+      "inContest": true,
+      "attempts": [
+        {
+          "id": 290100815,
+          "handle": "arjun_k",
+          "createdAt": 1765637100,
+          "relativeTimeSeconds": 600,
+          "inContest": true,
+          "contestId": 1922,
+          "problemIndex": "B",
+          "problemKey": "1922B",
+          "problemName": "Balanced Brackets",
+          "problemRating": 1100,
+          "tags": [
+            "greedy",
+            "math"
+          ],
+          "participantType": "CONTESTANT",
+          "language": "GNU C++20 (64)",
+          "verdict": "OK",
+          "passedTestCount": 46,
+          "timeConsumedMillis": 86,
+          "memoryConsumedBytes": 18874368
+        }
+      ],
+      "attemptCount": 1,
+      "solved": true,
+      "attemptsToSolve": 1,
+      "wastedSubmissions": 0,
+      "verdictSequence": [
+        "OK"
+      ],
+      "firstAttemptAt": 1765637100,
+      "solvedAt": 1765637100,
+      "timeToSolveSeconds": 0,
+      "firstAttemptRelativeSeconds": 600,
+      "solveOrderInContest": 1,
+      "abandoned": false,
+      "mistakeTags": []
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "windows": [
+    {
+      "periodStart": 1764547200,
+      "label": "2025-12",
+      "contests": 1,
+      "ratingDelta": 52,
+      "firstAttemptAccuracy": 0.6,
+      "wastedPerContest": 5.0,
+      "tagCounts": {
+        "EDGE_CASE_BOUNDARY": 2,
+        "MISREAD_STATEMENT": 2,
+        "SLOW_IMPLEMENTATION": 2,
+        "COMPLEXITY_TLE": 1,
+        "WRONG_ALGORITHM_CHOICE": 1
+      }
+    },
+    {
+      "periodStart": 1767225600,
+      "label": "2026-01",
+      "contests": 1,
+      "ratingDelta": 47,
+      "firstAttemptAccuracy": 0.4,
+      "wastedPerContest": 4.0,
+      "tagCounts": {
+        "COMPLEXITY_TLE": 2,
+        "EDGE_CASE_BOUNDARY": 1,
+        "WRONG_ALGORITHM_CHOICE": 1,
+        "SLOW_IMPLEMENTATION": 1,
+        "MISREAD_STATEMENT": 1
+      }
+    },
+    {
+      "periodStart": 1769904000,
+      "label": "2026-02",
+      "contests": 1,
+      "ratingDelta": -28,
+      "firstAttemptAccuracy": 0.6,
+      "wastedPerContest": 3.0,
+      "tagCounts": {
+        "GIVE_UP_ABANDONED": 2,
+        "MEMORY_BLOWUP": 1,
+        "MISREAD_STATEMENT": 1,
+        "EDGE_CASE_BOUNDARY": 1
+      }
+    },
+    {
+      "periodStart": 1772323200,
+      "label": "2026-03",
+      "contests": 1,
+      "ratingDelta": 42,
+      "firstAttemptAccuracy": 0.5,
+      "wastedPerContest": 10.0,
+      "tagCounts": {
+        "MEMORY_BLOWUP": 2,
+        "PATCH_LOOP": 2,
+        "GIVE_UP_ABANDONED": 2,
+        "MISREAD_STATEMENT": 2,
+        "INTERACTIVE_FLUSH": 1,
+        "RUNTIME_INDEX_ERROR": 1
+      }
+    },
+    {
+      "periodStart": 1775001600,
+      "label": "2026-04",
+      "contests": 1,
+      "ratingDelta": -25,
+      "firstAttemptAccuracy": 0.333,
+      "wastedPerContest": 6.0,
+      "tagCounts": {
+        "COMPLEXITY_TLE": 3,
+        "GIVE_UP_ABANDONED": 2,
+        "INTERACTIVE_FLUSH": 1,
+        "MISREAD_STATEMENT": 1,
+        "WRONG_ALGORITHM_CHOICE": 1,
+        "PATCH_LOOP": 1
+      }
+    },
+    {
+      "periodStart": 1777593600,
+      "label": "2026-05",
+      "contests": 1,
+      "ratingDelta": 71,
+      "firstAttemptAccuracy": 0.4,
+      "wastedPerContest": 5.0,
+      "tagCounts": {
+        "GIVE_UP_ABANDONED": 2,
+        "MISREAD_STATEMENT": 2,
+        "COMPILE_HASTE": 1,
+        "EDGE_CASE_BOUNDARY": 1,
+        "RUNTIME_INDEX_ERROR": 1
+      }
+    },
+    {
+      "periodStart": 1780272000,
+      "label": "2026-06",
+      "contests": 1,
+      "ratingDelta": 41,
+      "firstAttemptAccuracy": 0.4,
+      "wastedPerContest": 5.0,
+      "tagCounts": {
+        "MISREAD_STATEMENT": 3,
+        "GIVE_UP_ABANDONED": 2,
+        "COMPLEXITY_TLE": 1,
+        "WRONG_ALGORITHM_CHOICE": 1,
+        "OVERFLOW_SUSPECTED": 1
+      }
+    },
+    {
+      "periodStart": 1782864000,
+      "label": "2026-07",
+      "contests": 2,
+      "ratingDelta": 14,
+      "firstAttemptAccuracy": 0.222,
+      "wastedPerContest": 5.5,
+      "tagCounts": {
+        "MISREAD_STATEMENT": 5,
+        "COMPLEXITY_TLE": 4,
+        "WRONG_ALGORITHM_CHOICE": 3,
+        "GIVE_UP_ABANDONED": 2,
+        "SLOW_IMPLEMENTATION": 2,
+        "EDGE_CASE_BOUNDARY": 1
+      }
+    },
+    {
+      "periodStart": 1785542400,
+      "label": "2026-08",
+      "contests": 0,
+      "ratingDelta": 0,
+      "firstAttemptAccuracy": 0.0,
+      "wastedPerContest": 0.0,
+      "tagCounts": {
+        "COMPLEXITY_TLE": 2,
+        "GIVE_UP_ABANDONED": 2,
+        "PATCH_LOOP": 1
+      }
+    },
+    {
+      "periodStart": 1788220800,
+      "label": "2026-09",
+      "contests": 1,
+      "ratingDelta": -31,
+      "firstAttemptAccuracy": 0.6,
+      "wastedPerContest": 3.0,
+      "tagCounts": {
+        "COMPLEXITY_TLE": 1,
+        "GIVE_UP_ABANDONED": 1,
+        "OVERFLOW_SUSPECTED": 1
+      }
+    },
+    {
+      "periodStart": 1790812800,
+      "label": "2026-10",
+      "contests": 1,
+      "ratingDelta": 62,
+      "firstAttemptAccuracy": 0.333,
+      "wastedPerContest": 8.0,
+      "tagCounts": {
+        "COMPLEXITY_TLE": 2,
+        "MISREAD_STATEMENT": 2,
+        "GIVE_UP_ABANDONED": 1,
+        "RUNTIME_INDEX_ERROR": 1,
+        "OVERFLOW_SUSPECTED": 1,
+        "WRONG_ALGORITHM_CHOICE": 1
+      }
+    },
+    {
+      "periodStart": 1793491200,
+      "label": "2026-11",
+      "contests": 1,
+      "ratingDelta": -44,
+      "firstAttemptAccuracy": 0.4,
+      "wastedPerContest": 7.0,
+      "tagCounts": {
+        "EDGE_CASE_BOUNDARY": 2,
+        "GIVE_UP_ABANDONED": 2,
+        "MEMORY_BLOWUP": 1,
+        "MISREAD_STATEMENT": 1,
+        "SLOW_IMPLEMENTATION": 1,
+        "OVERFLOW_SUSPECTED": 1
+      }
+    },
+    {
+      "periodStart": 1796083200,
+      "label": "2026-12",
+      "contests": 1,
+      "ratingDelta": 22,
+      "firstAttemptAccuracy": 0.5,
+      "wastedPerContest": 3.0,
+      "tagCounts": {
+        "MEMORY_BLOWUP": 1,
+        "MISREAD_STATEMENT": 1,
+        "COMPLEXITY_TLE": 1,
+        "WRONG_ALGORITHM_CHOICE": 1,
+        "SLOW_IMPLEMENTATION": 1
+      }
+    }
+  ],
+  "consistencyScore": 0.66,
+  "improving": [
+    "EDGE_CASE_BOUNDARY"
+  ],
+  "persistent": [
+    "COMPLEXITY_TLE",
+    "GIVE_UP_ABANDONED",
+    "MISREAD_STATEMENT"
+  ]
+}

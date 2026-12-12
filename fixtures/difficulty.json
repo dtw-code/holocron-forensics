@@ -1,0 +1,113 @@
+{
+  "handle": "arjun_k",
+  "generatedAt": 1765200000,
+  "userRating": 1512,
+  "bands": [
+    {
+      "band": "<1000",
+      "low": 0,
+      "high": 999,
+      "attempted": 13,
+      "solved": 12,
+      "successRate": 0.923,
+      "firstAttemptAccuracy": 0.846,
+      "avgAttemptsToSolve": 1.08,
+      "avgMinutesToSolve": 1.5,
+      "mistakeMix": {
+        "EDGE_CASE_BOUNDARY": 2,
+        "GIVE_UP_ABANDONED": 1,
+        "SLOW_IMPLEMENTATION": 1
+      },
+      "cliff": false
+    },
+    {
+      "band": "1000-1199",
+      "low": 1000,
+      "high": 1199,
+      "attempted": 13,
+      "solved": 12,
+      "successRate": 0.923,
+      "firstAttemptAccuracy": 0.846,
+      "avgAttemptsToSolve": 1.17,
+      "avgMinutesToSolve": 1.2,
+      "mistakeMix": {
+        "MISREAD_STATEMENT": 1,
+        "COMPLEXITY_TLE": 1,
+        "WRONG_ALGORITHM_CHOICE": 1,
+        "SLOW_IMPLEMENTATION": 1,
+        "EDGE_CASE_BOUNDARY": 1,
+        "GIVE_UP_ABANDONED": 1
+      },
+      "cliff": false
+    },
+    {
+      "band": "1400-1599",
+      "low": 1400,
+      "high": 1599,
+      "attempted": 19,
+      "solved": 16,
+      "successRate": 0.842,
+      "firstAttemptAccuracy": 0.316,
+      "avgAttemptsToSolve": 2.06,
+      "avgMinutesToSolve": 11.9,
+      "mistakeMix": {
+        "MISREAD_STATEMENT": 6,
+        "COMPLEXITY_TLE": 6,
+        "WRONG_ALGORITHM_CHOICE": 5,
+        "OVERFLOW_SUSPECTED": 4,
+        "EDGE_CASE_BOUNDARY": 4,
+        "SLOW_IMPLEMENTATION": 3,
+        "GIVE_UP_ABANDONED": 3,
+        "COMPILE_HASTE": 1,
+        "RUNTIME_INDEX_ERROR": 1,
+        "INTERACTIVE_FLUSH": 1
+      },
+      "cliff": false
+    },
+    {
+      "band": "1600-1799",
+      "low": 1600,
+      "high": 1799,
+      "attempted": 18,
+      "solved": 9,
+      "successRate": 0.5,
+      "firstAttemptAccuracy": 0.0,
+      "avgAttemptsToSolve": 3.11,
+      "avgMinutesToSolve": 19.9,
+      "mistakeMix": {
+        "MISREAD_STATEMENT": 12,
+        "GIVE_UP_ABANDONED": 9,
+        "COMPLEXITY_TLE": 8,
+        "MEMORY_BLOWUP": 3,
+        "PATCH_LOOP": 3,
+        "WRONG_ALGORITHM_CHOICE": 3,
+        "SLOW_IMPLEMENTATION": 2,
+        "RUNTIME_INDEX_ERROR": 1,
+        "EDGE_CASE_BOUNDARY": 1
+      },
+      "cliff": true
+    },
+    {
+      "band": "1800-1999",
+      "low": 1800,
+      "high": 1999,
+      "attempted": 5,
+      "solved": 1,
+      "successRate": 0.2,
+      "firstAttemptAccuracy": 0.0,
+      "avgAttemptsToSolve": 3.0,
+      "avgMinutesToSolve": 26.0,
+      "mistakeMix": {
+        "GIVE_UP_ABANDONED": 4,
+        "MISREAD_STATEMENT": 2,
+        "COMPLEXITY_TLE": 2,
+        "MEMORY_BLOWUP": 2,
+        "RUNTIME_INDEX_ERROR": 1,
+        "INTERACTIVE_FLUSH": 1,
+        "PATCH_LOOP": 1
+      },
+      "cliff": false
+    }
+  ],
+  "cliffBand": "1600-1799"
+}
