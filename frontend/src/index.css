@@ -1,132 +1,495 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* ---------------------------------------------------------------- tokens */
 :root {
   --mint: #61e4c3;
-  background: #0b111b;
-  color: #eef3fb;
+  --mint-dim: #2d7f6d;
+  --bg: #0b111b;
+  --bg-raised: #0f1723;
+  --panel: #111b29;
+  --panel-hi: #16223240;
+  --line: #243244;
+  --line-strong: #34475f;
+  --text: #eef3fb;
+  --text-dim: #a5b5cb;
+  --text-faint: #7a8ba3;
+  --amber: #fac574;
+  --red: #ff828c;
+
+  background: var(--bg);
+  color: var(--text);
   font:
-    15px/1.55 "Segoe UI",
+    15px/1.55 "Segoe UI Variable Text",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
     sans-serif;
   font-variant-numeric: tabular-nums;
+  accent-color: var(--mint);
+  color-scheme: dark;
 }
+
+code,
+kbd,
+.mono,
+a {
+  font-family: "Cascadia Mono", "JetBrains Mono", Consolas, ui-monospace,
+    SFMono-Regular, monospace;
+}
+
+* {
+  scrollbar-color: var(--line-strong) transparent;
+  scrollbar-width: thin;
+}
+
+::selection {
+  background: var(--mint);
+  color: #06201c;
+}
+
+/* Visible keyboard focus everywhere. The original build had none, which made
+   the tab bar and the clickable chart bars unusable without a mouse. */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
 .wrap {
-  width: min(1152px, 92%);
+  width: min(1240px, 94%);
   margin: auto;
 }
-header,
-nav {
-  border-bottom: 1px solid #253143;
-}
+
+/* ---------------------------------------------------------------- header */
 header {
-  padding: 22px 0;
-  background: #0f1723;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  padding: 16px 0;
+  background: #0f1723f2;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
 }
+
+.brand {
+  letter-spacing: -0.02em;
+}
+
+.brand-sub {
+  color: var(--text-faint);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-family: inherit;
+}
+
 input,
-.primary {
+.primary,
+.ghost {
   padding: 9px 16px;
-  border-radius: 7px;
+  border-radius: 8px;
+  transition:
+    background 0.13s ease,
+    border-color 0.13s ease,
+    color 0.13s ease;
 }
+
 input {
-  width: min(46vw, 260px);
-  background: #0b111b;
-  border: 1px solid #344459;
+  width: min(46vw, 230px);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  color: var(--text);
 }
+
+input::placeholder {
+  color: var(--text-faint);
+}
+
+input:hover {
+  border-color: #46607d;
+}
+
+input:focus {
+  border-color: var(--mint);
+}
+
 .primary {
   background: var(--mint);
   color: #09221f;
   font-weight: 650;
 }
-.primary:hover {
+
+.primary:hover:not(:disabled) {
   background: #93f5dd;
 }
-nav {
-  display: flex;
-  gap: 32px;
-  overflow: auto;
-  margin-bottom: 32px;
+
+.primary:disabled {
+  opacity: 0.55;
+  cursor: progress;
 }
+
+.ghost {
+  border: 1px solid var(--line-strong);
+  color: var(--text-dim);
+}
+
+.ghost:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+/* Quick-pick demo handles. Judges should never have to know a handle. */
+.chip-handle {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  color: var(--text-dim);
+}
+
+.chip-handle:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+.chip-handle[aria-pressed="true"] {
+  border-color: var(--mint-dim);
+  background: #12322f;
+  color: var(--mint);
+}
+
+/* ------------------------------------------------------------------- nav */
+nav {
+  position: sticky;
+  top: 69px;
+  z-index: 20;
+  display: flex;
+  gap: 28px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin-bottom: 28px;
+  background: #0b111bf2;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: none;
+}
+
+nav::-webkit-scrollbar {
+  display: none;
+}
+
 nav button {
-  padding: 20px 0;
+  padding: 16px 0;
   white-space: nowrap;
   color: #a1b0c4;
   border-bottom: 2px solid transparent;
+  font-size: 14px;
+  transition: color 0.13s ease;
 }
-nav button[aria-pressed="true"],
-nav button:hover,
-a {
+
+nav button:hover {
+  color: var(--text);
+}
+
+nav button[aria-selected="true"],
+nav button[aria-pressed="true"] {
   color: var(--mint);
   border-color: currentColor;
+  font-weight: 600;
 }
+
+/* --------------------------------------------------------------- type */
 h1 {
-  font-size: 30px;
+  font-size: clamp(26px, 3vw, 32px);
   font-weight: 650;
   letter-spacing: -0.035em;
 }
+
 h2 {
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 600;
-  margin-bottom: 15px;
+  letter-spacing: -0.01em;
 }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.lede {
+  color: var(--text-faint);
+  font-size: 14px;
+}
+
 small {
-  color: #fac574;
+  color: var(--amber);
   background: #352b1c;
   padding: 3px 9px;
-  border-radius: 5px;
+  border-radius: 999px;
   font-size: 12px;
+  white-space: nowrap;
 }
-section {
-  border: 1px solid #273447;
-  background: #111b29;
-  border-radius: 12px;
-  padding: clamp(15px, 2vw, 26px);
-  margin-bottom: 20px;
-  min-width: 0;
-}
+
 code,
 p,
 th {
-  color: #a5b5cb;
+  color: var(--text-dim);
 }
-main {
-  padding-bottom: 40px;
-}
-table {
-  width: 100%;
-  text-align: left;
-  white-space: nowrap;
-}
-td,
-th {
-  padding: 14px 12px;
-  border-bottom: 1px solid #283648;
-}
-th {
-  font-weight: 500;
-}
+
 a {
-  font-family: monospace;
+  color: var(--mint);
 }
+
 a:hover {
   text-decoration: underline;
 }
+
+main {
+  padding-bottom: 64px;
+}
+
+/* ---------------------------------------------------------------- panels */
+section {
+  border: 1px solid #273447;
+  background: var(--panel);
+  border-radius: 14px;
+  padding: clamp(15px, 2vw, 24px);
+  margin-bottom: 18px;
+  min-width: 0;
+}
+
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Stat tile */
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tile-value {
+  font-size: clamp(26px, 3.2vw, 34px);
+  line-height: 1.1;
+  margin-top: 8px;
+  letter-spacing: -0.02em;
+}
+
+.tile-note {
+  color: var(--text-faint);
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* ---------------------------------------------------------------- tables */
+table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  padding: 12px;
+  border-bottom: 1px solid #22303f;
+  vertical-align: middle;
+}
+
+th {
+  font-weight: 500;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-faint);
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+  z-index: 1;
+}
+
+.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+tbody tr.row:hover {
+  background: #16222f;
+}
+
+tbody tr.row-open {
+  background: #16222f;
+}
+
+tbody tr.row-open > td {
+  border-bottom-color: transparent;
+}
+
+.disclosure {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  color: var(--text);
+}
+
+.disclosure::before {
+  content: "›";
+  display: inline-block;
+  width: 14px;
+  color: var(--text-faint);
+  transition: transform 0.15s ease;
+}
+
+.disclosure[aria-expanded="true"]::before {
+  transform: rotate(90deg);
+  color: var(--mint);
+}
+
+.truncate-cell {
+  display: block;
+  max-width: 34ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scroll-x {
+  overflow-x: auto;
+  margin: 0 -4px;
+  padding: 0 4px;
+}
+
+/* ----------------------------------------------------------------- chips */
+.chip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #1c2838;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tag-chip {
+  border: 1px solid var(--line-strong);
+  color: var(--text-dim);
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
 .action {
   background: #12322f;
+  border: 1px solid #1d4a44;
 }
+
 .action b {
   color: var(--mint);
 }
+
+meter {
+  width: 72px;
+  height: 6px;
+  background: #22303f;
+  border-radius: 999px;
+}
+
+meter::-webkit-meter-bar {
+  background: #22303f;
+  border: 0;
+  border-radius: 999px;
+}
+
 meter::-webkit-meter-optimum-value {
   background: var(--mint);
+  border-radius: 999px;
 }
+
+meter::-moz-meter-bar {
+  background: var(--mint);
+  border-radius: 999px;
+}
+
+/* -------------------------------------------------------------- loading */
+.skeleton {
+  background: linear-gradient(90deg, #16222f 25%, #1d2b3b 50%, #16222f 75%);
+  background-size: 300% 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 10px;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -300% 0;
+  }
+}
+
+.progress {
+  height: 2px;
+  background: #1d2b3b;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.progress::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 35%;
+  background: var(--mint);
+  animation: slide 1.3s ease-in-out infinite;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(340%);
+  }
+}
+
+.fade-in {
+  animation: fade 0.22s ease both;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ----------------------------------------------------------------- print */
 @page {
   size: A4;
   margin: 14mm;
 }
+
 @media print {
   header,
   nav,
-  button {
+  button,
+  .no-print {
     display: none !important;
   }
   :root,
@@ -138,6 +501,7 @@ meter::-webkit-meter-optimum-value {
     background: white !important;
     color: black !important;
     box-shadow: none !important;
+    backdrop-filter: none !important;
   }
   .wrap {
     width: 100%;
@@ -166,6 +530,9 @@ meter::-webkit-meter-optimum-value {
     border: 1px solid #aaa;
     margin-top: 10pt;
     padding: 8pt;
+  }
+  .tag-chip {
+    border-color: #bbb;
   }
   meter {
     print-color-adjust: exact;

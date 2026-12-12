@@ -14,6 +14,8 @@ const tabs = {
   report: "Report",
 };
 type Tab = keyof typeof tabs;
+// Pre-warmed caches (see scripts/seed.py) — one click, instant analysis.
+const demoHandles = ["tourist", "Errichto", "SecondThread", "neal", "jiangly"];
 class PanelBoundary extends Component<
   { children: ReactNode; fallback: ReactNode },
   { failed: boolean }
@@ -96,6 +98,21 @@ export default function App() {
               Analyse →
             </button>
           </form>
+          <div className="flex items-center gap-2 order-last w-full lg:order-none lg:w-auto">
+            <span className="eyebrow">Try</span>
+            {demoHandles.map((h) => (
+              <button
+                key={h}
+                type="button"
+                className="chip-handle"
+                aria-pressed={h === p.handle}
+                disabled={loading}
+                onClick={() => setHandle(h)}
+              >
+                {h}
+              </button>
+            ))}
+          </div>
           {!loading && !failure && (
             <div className="flex items-center gap-3">
               <b>{p.handle}</b>
@@ -108,21 +125,34 @@ export default function App() {
         </div>
       </header>
       <main className="wrap">
-        <nav>
+        <nav role="tablist" aria-label="Analysis panels">
           {(Object.keys(tabs) as Tab[]).map((t) => (
-            <button key={t} aria-pressed={tab === t} onClick={() => select(t)}>
+            <button
+              key={t}
+              role="tab"
+              aria-selected={tab === t}
+              onClick={() => {
+                select(t);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }}
+            >
               {tabs[t]}
             </button>
           ))}
         </nav>
         {loading ? (
-          <div role="status" className="animate-pulse">
-            <p className="mb-4">
-              Analysing submissions… First-time handles can take up to 90
-              seconds to import.
+          <div role="status" aria-live="polite">
+            <div className="progress mb-5" />
+            <p className="mb-5">
+              Analysing submissions for <b>{handle}</b>… a handle we have never
+              seen before can take up to 90 seconds to import.
             </p>
-            <section className="h-32" />
-            <section className="h-80" />
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4">
+              {[0, 1, 2, 3].map((i) => (
+                <div key={i} className="skeleton h-28" />
+              ))}
+            </div>
+            <div className="skeleton h-80" />
           </div>
         ) : failure ? (
           <section role="alert">
@@ -132,6 +162,9 @@ export default function App() {
                 ? `Check the spelling of “${failure.handle}” and try again.`
                 : `Couldn’t load submissions for “${failure.handle}”. Please try again.`}
             </p>
+            <button className="ghost mt-4" onClick={() => setFailure(null)}>
+              Dismiss
+            </button>
           </section>
         ) : (
           <>
