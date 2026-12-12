@@ -1,55 +1,134 @@
-/**
- * C0 placeholder. P3 owns frontend/** from Gate 1 and replaces this in C8.
- *
- * It exists to prove three things before P3 writes a line: the toolchain
- * builds, Tailwind is wired, and the contract fixtures import from outside the
- * Vite root. If this page renders its numbers, the scaffold is sound.
- */
-import { useEffect, useState } from "react";
-import report from "../../fixtures/report.json";
-import difficulty from "../../fixtures/difficulty.json";
-
-const API_BASE = import.meta.env.VITE_API_BASE ?? "http://localhost:8000";
-
+import { Report } from "./lib/Report";
+import { Recurring, Contests, Difficulty, Pressure } from "./lib/Analysis";
+import { Overview, Mistakes } from "./lib/Profile";
+import { Component, ReactNode, useState } from "react";
+import { analyse, samples } from "./api/client";
+import type { Dashboard } from "./api/types";
+const tabs = {
+  profile: "Overview",
+  mistakes: "Mistakes",
+  recurring: "Recurring",
+  contests: "Contests",
+  difficulty: "Difficulty",
+  timepressure: "Time pressure",
+  report: "Report",
+};
+type Tab = keyof typeof tabs;
+class PanelBoundary extends Component<
+  { children: ReactNode; fallback: ReactNode },
+  { failed: boolean }
+> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    return this.state.failed ? this.props.fallback : this.props.children;
+  }
+}
+function panel(tab: Tab, d: Dashboard) {
+  if (tab === "profile") return <Overview p={d.profile.data} />;
+  if (tab === "mistakes") return <Mistakes m={d.mistakes.data} />;
+  if (tab === "recurring") return <Recurring r={d.recurring.data} />;
+  if (tab === "contests") return <Contests c={d.contests.data} />;
+  if (tab === "difficulty") return <Difficulty d={d.difficulty.data} />;
+  if (tab === "timepressure") return <Pressure d={d} />;
+  if (tab === "report") return <Report report={d.report.data} />;
+  return null;
+}
 export default function App() {
-  const [api, setApi] = useState<string>("checking…");
-
-  useEffect(() => {
-    fetch(`${API_BASE}/api/health`)
-      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((j) => setApi(j.ok ? "reachable" : "unexpected response"))
-      .catch(() => setApi("unreachable — fixtures only"));
-  }, []);
-
+  const [d, setData] = useState(samples);
+  const [tab, select] = useState<Tab>("profile");
+  const [loading, setLoading] = useState(false);
+  const p = d.profile.data;
+  const [handle, setHandle] = useState(p.handle);
   return (
-    <main className="mx-auto max-w-3xl px-6 py-16">
-      <p className="font-mono text-xs uppercase tracking-widest text-slate-500">
-        holocron / c0 scaffold
-      </p>
-      <h1 className="mt-3 text-3xl font-semibold tracking-tight text-slate-100">
-        Forensics
-      </h1>
-      <p className="mt-4 text-slate-400">
-        Contract frozen. P3 replaces this page in C8.
-      </p>
-
-      <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded border border-slate-800 bg-slate-800 sm:grid-cols-4">
-        {[
-          ["backend", api],
-          ["findings", String(report.findings.length)],
-          ["rating bands", String(difficulty.bands.length)],
-          ["cliff band", difficulty.cliffBand ?? "none"],
-        ].map(([k, v]) => (
-          <div key={k} className="bg-slate-950 px-4 py-5">
-            <dt className="text-xs uppercase tracking-wide text-slate-500">{k}</dt>
-            <dd className="num mt-1 font-mono text-sm text-slate-200">{v}</dd>
+    <>
+      <header>
+        <div className="wrap flex flex-wrap items-center justify-between gap-5">
+          <strong className="flex items-center gap-3 text-xl tracking-tight">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              stroke="var(--mint)"
+              strokeWidth="2.4"
+            >
+              <path d="M3 11V4h8M21 4h8v7M29 21v7h-8M11 28H3v-7M9 21v-7m7 7V9m7 12V12" />
+            </svg>
+            Forensics
+          </strong>
+          <form
+            className="flex gap-2"
+            onSubmit={async (e) => {
+              e.preventDefault();
+              if (!handle.trim() || loading) return;
+              setLoading(true);
+              try {
+                setData(await analyse(handle.trim()));
+              } finally {
+                setLoading(false);
+              }
+            }}
+          >
+            <input
+              required
+              aria-label="Codeforces handle"
+              value={handle}
+              onChange={(e) => setHandle(e.target.value)}
+              placeholder="Codeforces handle"
+            />
+            <button className="primary" disabled={loading}>
+              Analyse →
+            </button>
+          </form>
+          <div className="flex items-center gap-3">
+            <b>{p.handle}</b>
+            <code>
+              {p.rating ?? "—"} · max {p.maxRating ?? "—"}
+            </code>
+            {d.profile.stale && <small>sample data</small>}
           </div>
-        ))}
-      </dl>
-
-      <p className="mt-10 border-l-2 border-slate-700 pl-4 text-sm leading-relaxed text-slate-400">
-        {report.headline}
-      </p>
-    </main>
+        </div>
+      </header>
+      <main className="wrap">
+        <nav>
+          {(Object.keys(tabs) as Tab[]).map((t) => (
+            <button key={t} aria-pressed={tab === t} onClick={() => select(t)}>
+              {tabs[t]}
+            </button>
+          ))}
+        </nav>
+        {loading ? (
+          <div role="status" aria-label="Analysing" className="animate-pulse">
+            <section className="h-32" />
+            <section className="h-80" />
+          </div>
+        ) : (
+          <>
+            <div className="flex items-center flex-wrap gap-4 mb-6">
+              <h1>{tabs[tab]}</h1>
+              {d[tab].stale && (
+                <small>sample data · {d[tab].data.handle}</small>
+              )}
+            </div>
+            <PanelBoundary
+              key={tab}
+              fallback={
+                <>
+                  <small>
+                    Invalid response · sample data · {samples[tab].data.handle}
+                  </small>
+                  {panel(tab, samples)}
+                </>
+              }
+            >
+              {panel(tab, d)}
+            </PanelBoundary>
+          </>
+        )}
+      </main>
+    </>
   );
 }
