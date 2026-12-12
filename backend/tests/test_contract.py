@@ -10,6 +10,7 @@ import json
 import os
 
 import pytest
+from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
 from app import schemas
@@ -24,8 +25,12 @@ from app.constants import (
 )
 from app.fixtures_io import FIXTURE_DIR, NOT_INGESTED_HANDLE
 from app.main import app
+from app.routes_stub import router as stub_router
 
-client = TestClient(app)
+# Stub routes on their own: the real app answers 404 for un-ingested handles.
+stub_app = FastAPI()
+stub_app.include_router(stub_router)
+client = TestClient(stub_app)
 
 FIXTURE_MODELS = [
     ("profile.json", schemas.Profile),
@@ -163,7 +168,7 @@ def test_health():
 
 
 def test_root_reports_live_layers():
-    body = client.get("/").json()
+    body = TestClient(app).get("/").json()
     assert body["layers"]["stubs"] is True
 
 

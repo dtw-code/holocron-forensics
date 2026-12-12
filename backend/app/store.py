@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 from typing import Any, Dict, Optional
 
-from . import cf_client, normalize
+from . import cf_client, chains, normalize
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 PROBLEMSET_MAX_AGE_SECONDS = 24 * 3600
@@ -118,3 +118,21 @@ def summary(record: Dict[str, Any]) -> Dict[str, Any]:
         "ratingPoints": points,
         "cachedAt": record["cachedAt"],
     }
+
+
+def load_chains_and_meta(handle: str):
+    """(chains, submissions, meta) for the analytics routes.
+
+    Raises KeyError if the handle has not been ingested.
+    """
+    record = load(handle)
+    if record is None:
+        raise KeyError(handle)
+    submissions = record["submissions"]
+    meta = {
+        "handle": record["handle"],
+        "generatedAt": int(time.time()),
+        "userRating": record["user"].get("rating"),
+        "ratingHistory": record["ratingHistory"],
+    }
+    return chains.build_chains(submissions), submissions, meta
