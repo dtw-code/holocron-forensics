@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T13:18:49.432749+00:00",
+  "title": "Design System: HOLOCRON Forensics",
+  "extensions": {
+    "colorMeta": {
+      "slate-ground": {
+        "role": "neutral",
+        "displayName": "Slate Ground",
+        "canonical": "#0f1519",
+        "tonalRamp": [
+          "#070c10",
+          "#20262a",
+          "#3e4346",
+          "#5d6265",
+          "#7f8385",
+          "#a3a5a7",
+          "#c7c9cb",
+          "#edeff0"
+        ]
+      },
+      "slate-surface": {
+        "role": "neutral",
+        "displayName": "Slate Surface",
+        "canonical": "#151d23",
+        "tonalRamp": [
+          "#060c11",
+          "#1e262c",
+          "#3c4349",
+          "#5c6267",
+          "#7e8387",
+          "#a2a6a9",
+          "#c7c9cb",
+          "#eceff1"
+        ]
+      },
+      "slate-raised": {
+        "role": "neutral",
+        "displayName": "Slate Raised",
+        "canonical": "#1b252d",
+        "tonalRamp": [
+          "#050c12",
+          "#1c262e",
+          "#3a434b",
+          "#5a6269",
+          "#7d8389",
+          "#a0a6aa",
+          "#c6cacd",
+          "#eceff2"
+        ]
+      },
+      "slate-shell": {
+        "role": "neutral",
+        "displayName": "Slate Shell",
+        "canonical": "#17232c",
+        "tonalRamp": [
+          "#040c13",
+          "#1b2730",
+          "#39444c",
+          "#59636a",
+          "#7c848a",
+          "#a0a6ab",
+          "#c6cacd",
+          "#ebeff2"
+        ]
+      },
+      "row-tint": {
+        "role": "neutral",
+        "displayName": "Row Tint",
+        "canonical": "#18222a",
+        "tonalRamp": [
+          "#050c12",
+          "#1c262e",
+          "#3a434b",
+          "#5a6269",
+          "#7d8389",
+          "#a1a6aa",
+          "#c6cacc",
+          "#eceff2"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#26343e",
+        "tonalRamp": [
+          "#040c13",
+          "#1a2730",
+          "#37444e",
+          "#57636c",
+          "#7a848b",
+          "#9ea6ac",
+          "#c4cace",
+          "#ebeff2"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#3a4b58",
+        "tonalRamp": [
+          "#040c13",
+          "#1a2730",
+          "#344451",
+          "#546470",
+          "#77848f",
+          "#9ba7b0",
+          "#c1cbd2",
+          "#e9eff5"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#e9eef2",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#808385",
+          "#a2a5a8",
+          "#c5cacd",
+          "#eaeff3"
+        ]
+      },
+      "text-dim": {
+        "role": "neutral",
+        "displayName": "Dim",
+        "canonical": "#a3b2bd",
+        "tonalRamp": [
+          "#090c0d",
+          "#212629",
+          "#3c4348",
+          "#5a6369",
+          "#79848d",
+          "#99a7b2",
+          "#becbd5",
+          "#e4f0f9"
+        ]
+      },
+      "text-faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "canonical": "#7d8e9a",
+        "tonalRamp": [
+          "#070c0f",
+          "#1f262b",
+          "#39444b",
+          "#56636c",
+          "#758590",
+          "#98a8b3",
+          "#becbd5",
+          "#e5f0f8"
+        ]
+      },
+      "sunshine": {
+        "role": "primary",
+        "displayName": "Sunshine Gold",
+        "canonical": "#f2c14e",
+        "tonalRamp": [
+          "#120a00",
+          "#2e230c",
+          "#513f18",
+          "#765d24",
+          "#9e7d32",
+          "#c79f40",
+          "#f2c24f",
+          "#ffe98c"
+        ]
+      },
+      "sunshine-hover": {
+        "role": "primary",
+        "displayName": "Sunshine Hover",
+        "canonical": "#f7d27a",
+        "tonalRamp": [
+          "#100a01",
+          "#2b2414",
+          "#4c4126",
+          "#705f38",
+          "#96804b",
+          "#bea25e",
+          "#e8c573",
+          "#ffeb9c"
+        ]
+      },
+      "sunshine-pressed": {
+        "role": "primary",
+        "displayName": "Sunshine Pressed",
+        "canonical": "#d9a93b",
+        "tonalRamp": [
+          "#120a00",
+          "#312302",
+          "#533e0c",
+          "#795c19",
+          "#a17c27",
+          "#cb9d36",
+          "#eec265",
+          "#ffe99d"
+        ]
+      },
+      "sunshine-deep": {
+        "role": "primary",
+        "displayName": "Sunshine Deep",
+        "canonical": "#3a2f12",
+        "tonalRamp": [
+          "#120a00",
+          "#2e2408",
+          "#4b4127",
+          "#6a604a",
+          "#89826f",
+          "#aba595",
+          "#cdc9be",
+          "#f2eee6"
+        ]
+      },
+      "sunshine-ink": {
+        "role": "primary",
+        "displayName": "Sunshine Ink",
+        "canonical": "#fbe3a8",
+        "tonalRamp": [
+          "#0f0b03",
+          "#29251a",
+          "#484133",
+          "#6a6049",
+          "#8e8161",
+          "#b4a47a",
+          "#dcc794",
+          "#ffedb3"
+        ]
+      },
+      "gold-ink": {
+        "role": "primary",
+        "displayName": "Gold Ink",
+        "canonical": "#1d1405",
+        "tonalRamp": [
+          "#110a01",
+          "#2c2415",
+          "#494134",
+          "#676055",
+          "#878178",
+          "#a9a49e",
+          "#ccc9c4",
+          "#f1eee9"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Sky",
+        "canonical": "#7cb8e6",
+        "tonalRamp": [
+          "#040c14",
+          "#152735",
+          "#2a4559",
+          "#416581",
+          "#5a88ab",
+          "#73acd7",
+          "#9ad0fb",
+          "#c7f5ff"
+        ]
+      },
+      "radar-calm": {
+        "role": "tertiary",
+        "displayName": "Radar Calm",
+        "canonical": "#2f7a52",
+        "tonalRamp": [
+          "#001103",
+          "#002e17",
+          "#114e30",
+          "#29714b",
+          "#52926d",
+          "#7eb393",
+          "#aad5ba",
+          "#d7f8e2"
+        ]
+      },
+      "radar-olive": {
+        "role": "tertiary",
+        "displayName": "Radar Olive",
+        "canonical": "#7d9438",
+        "tonalRamp": [
+          "#080e00",
+          "#202a00",
+          "#3b480c",
+          "#586a20",
+          "#778d34",
+          "#9ab061",
+          "#bfd391",
+          "#e6f7c1"
+        ]
+      },
+      "radar-watch": {
+        "role": "tertiary",
+        "displayName": "Radar Watch",
+        "canonical": "#c2912c",
+        "tonalRamp": [
+          "#140900",
+          "#342100",
+          "#573d00",
+          "#7d5b0f",
+          "#a57a20",
+          "#cc9c41",
+          "#ecc279",
+          "#ffe9ad"
+        ]
+      },
+      "radar-orange": {
+        "role": "tertiary",
+        "displayName": "Radar Orange",
+        "canonical": "#d0652e",
+        "tonalRamp": [
+          "#1e0100",
+          "#441300",
+          "#6d2b04",
+          "#994517",
+          "#c8602b",
+          "#e9885b",
+          "#ffb28c",
+          "#ffdcbd"
+        ]
+      },
+      "radar-severe": {
+        "role": "tertiary",
+        "displayName": "Radar Severe",
+        "canonical": "#c23a40",
+        "tonalRamp": [
+          "#250000",
+          "#4e0008",
+          "#7a141d",
+          "#a92d34",
+          "#d15354",
+          "#ee807d",
+          "#ffaca8",
+          "#ffd8d4"
+        ]
+      },
+      "calm-text": {
+        "role": "tertiary",
+        "displayName": "Calm Text",
+        "canonical": "#7fd3a2",
+        "tonalRamp": [
+          "#030f07",
+          "#152a1e",
+          "#294a37",
+          "#3f6d52",
+          "#56916f",
+          "#6eb88d",
+          "#8edeae",
+          "#bdffd7"
+        ]
+      },
+      "watch-text": {
+        "role": "tertiary",
+        "displayName": "Watch Text",
+        "canonical": "#e6c27a",
+        "tonalRamp": [
+          "#100a02",
+          "#2c2414",
+          "#4d4026",
+          "#715f3a",
+          "#977f4f",
+          "#bfa165",
+          "#e8c47d",
+          "#ffeaad"
+        ]
+      },
+      "severe-text": {
+        "role": "tertiary",
+        "displayName": "Severe Text",
+        "canonical": "#ff9a94",
+        "tonalRamp": [
+          "#160606",
+          "#371d1b",
+          "#5e3532",
+          "#884f4c",
+          "#b46b67",
+          "#e38883",
+          "#ffaba5",
+          "#ffd5cf"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Panel question, one per panel."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Report finding titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text and outlook sentence."
+      },
+      "guide": {
+        "displayName": "Guide",
+        "purpose": "How-to-read line under every heading."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Strip labels, table heads, key captions; sentence case."
+      },
+      "figure-headline": {
+        "displayName": "Figure Headline",
+        "purpose": "The outlook band's one number."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Reading values and report rank numerals."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Values printed in strip cells, on dots and at bar ends."
+      }
+    },
+    "categorical": {
+      "purpose": "One hue per mistake tag, fixed by TAG_ORDER via causeColor(tag).",
+      "values": [
+        "#b99cf0",
+        "#5fcfc0",
+        "#e78fbf",
+        "#8fa3f0",
+        "#c9b98a",
+        "#c07ab8",
+        "#3f9c92",
+        "#6d7fd6",
+        "#f0b8d0",
+        "#9a8fc0",
+        "#d6c7a8",
+        "#7d8e9a"
+      ]
+    },
+    "radarRamp": {
+      "fill": [
+        "#2f7a52",
+        "#7d9438",
+        "#c2912c",
+        "#d0652e",
+        "#c23a40"
+      ],
+      "text": [
+        "#e9f6ee",
+        "#f4f6e4",
+        "#1d1405",
+        "#1f0c03",
+        "#fff1f1"
+      ],
+      "purpose": "Sequential 'how much trouble' scale; always shipped with RadarKey."
+    },
+    "rankZones": [
+      {
+        "name": "Newbie",
+        "color": "#8b949c"
+      },
+      {
+        "name": "Pupil",
+        "color": "#77c25b"
+      },
+      {
+        "name": "Specialist",
+        "color": "#4fc0b0"
+      },
+      {
+        "name": "Expert",
+        "color": "#6f9cf0"
+      },
+      {
+        "name": "Candidate Master",
+        "color": "#c58bf0"
+      },
+      {
+        "name": "Master",
+        "color": "#f0b04f"
+      },
+      {
+        "name": "International Master",
+        "color": "#f0954f"
+      },
+      {
+        "name": "Grandmaster",
+        "color": "#f06a5f"
+      },
+      {
+        "name": "International GM",
+        "color": "#ef4f4f"
+      },
+      {
+        "name": "Legendary GM",
+        "color": "#ff3b3b"
+      }
+    ],
+    "shadows": [
+      {
+        "name": "tooltip",
+        "value": "0 10px 28px rgba(0,0,0,.45)",
+        "purpose": "Chart tooltip only; the system is otherwise flat."
+      },
+      {
+        "name": "open-row-ring",
+        "value": "inset 0 0 0 1px #f2c14e",
+        "purpose": "Expanded mistake bar-list row."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "2px solid #f2c14e, offset 2px, radius 4px",
+        "purpose": "All interactive elements via :focus-visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "House ease for every transition."
+      },
+      {
+        "name": "hover",
+        "value": "150ms",
+        "purpose": "Colour and border transitions on controls."
+      },
+      {
+        "name": "disclosure",
+        "value": "180ms rotate(90deg)",
+        "purpose": "Table disclosure chevron."
+      },
+      {
+        "name": "panel-enter",
+        "value": "240ms, translateY(6px) and fade",
+        "purpose": "Panel mount."
+      },
+      {
+        "name": "shimmer",
+        "value": "1.4s linear infinite",
+        "purpose": "Loading skeleton."
+      },
+      {
+        "name": "progress",
+        "value": "1.3s ease-in-out infinite",
+        "purpose": "3px gold ingest progress slider."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "prefers-reduced-motion collapses all animation and transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "720px"
+      },
+      {
+        "name": "stack-identity",
+        "value": "900px"
+      },
+      {
+        "name": "split-collapse",
+        "value": "1080px"
+      },
+      {
+        "name": "wrap-max",
+        "value": "1320px"
+      }
+    ],
+    "layout": {
+      "wrap": "min(1320px, 100% - 48px)",
+      "stripLabelColumn": "188px",
+      "aside": "300px, sticky at 132px",
+      "print": "A4, 14mm margins"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold action button: Analyse, Open the report.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Analyse</button>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:6px;font:700 14px/1.55 'Atkinson Hyperlegible Next',system-ui,sans-serif;cursor:pointer;transition:background .15s var(--ease),border-color .15s var(--ease)} .ds-btn-primary{background:var(--sun);color:#1d1405;border:1px solid var(--sun)} .ds-btn-primary:hover{background:var(--sun-hover)} .ds-btn-primary:active{background:#d9a93b} .ds-btn:focus-visible{outline:2px solid var(--sun);outline-offset:2px} .ds-btn:disabled{opacity:.55;cursor:progress}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Outlined secondary action.",
+      "html": "<button class=\"ds-btn-quiet\">Open the report</button>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-btn-quiet{display:inline-flex;padding:8px 16px;border-radius:6px;background:transparent;border:1px solid var(--line-strong);color:var(--text);font:500 14px/1.55 'Atkinson Hyperlegible Next',system-ui,sans-serif;cursor:pointer;transition:border-color .15s var(--ease)} .ds-btn-quiet:hover{border-color:var(--sun)} .ds-btn-quiet:active{background:var(--raised)} .ds-btn-quiet:focus-visible{outline:2px solid var(--sun);outline-offset:2px}"
+    },
+    {
+      "name": "Handle Input",
+      "kind": "input",
+      "refersTo": "input-handle",
+      "description": "Labelled handle field on the shell.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-h\">Codeforces handle</label><input id=\"ds-h\" placeholder=\"e.g. tourist\"></div>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-field{display:flex;flex-direction:column;gap:3px;background:var(--shell);padding:12px} .ds-field label{font-size:12px;color:var(--dim)} .ds-field input{width:240px;padding:8px 12px;border-radius:6px;background:var(--ground);border:1px solid var(--line-strong);color:var(--text);font:inherit;caret-color:var(--sun);transition:border-color .15s var(--ease)} .ds-field input:hover{border-color:#50677a} .ds-field input:focus,.ds-field input:focus-visible{border-color:var(--sun);outline:none} .ds-field input::placeholder{color:var(--faint)}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Panel tabs with gold underline on the current tab.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Overview</button><button role=\"tab\" aria-selected=\"false\">Mistakes</button><button role=\"tab\" aria-selected=\"false\">Report</button></div>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-tabs{display:flex;gap:4px;background:var(--shell);border-bottom:1px solid var(--line)} .ds-tabs button{padding:10px 14px 11px;background:none;border:0;border-bottom:3px solid transparent;color:var(--dim);font:14.5px/1.55 'Atkinson Hyperlegible Next',system-ui,sans-serif;cursor:pointer;transition:color .15s var(--ease),border-color .15s var(--ease)} .ds-tabs button:hover{color:var(--text)} .ds-tabs button:active{color:var(--text)} .ds-tabs button[aria-selected=true]{color:var(--text);font-weight:700;border-color:var(--sun)} :focus-visible{outline:2px solid var(--sun);outline-offset:2px}"
+    },
+    {
+      "name": "Demo Handle Chip",
+      "kind": "chip",
+      "refersTo": "chip-demo",
+      "description": "Pill chips for the demo handles; pressed state fills Sunshine Deep.",
+      "html": "<div class=\"ds-demo\">Examples: <button aria-pressed=\"true\">tourist</button><button aria-pressed=\"false\">neal</button></div>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-demo{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--dim)} .ds-demo button{padding:3px 10px;border-radius:999px;border:1px solid var(--line-strong);background:none;color:var(--text);font:13px/1.55 'Atkinson Hyperlegible Next',system-ui,sans-serif;cursor:pointer;transition:border-color .15s var(--ease)} .ds-demo button:hover{border-color:var(--sun)} .ds-demo button:active{background:var(--raised)} .ds-demo button[aria-pressed=true]{background:var(--sun-deep);border-color:var(--sun);color:var(--sun-ink)} :focus-visible{outline:2px solid var(--sun);outline-offset:2px}"
+    },
+    {
+      "name": "Outlook Band",
+      "kind": "custom",
+      "refersTo": "outlook-band",
+      "description": "The answer before the chart: one mono figure and its sentence, toned by state.",
+      "html": "<div class=\"ds-outlook\" style=\"--tone:#f2c14e\"><div class=\"ds-fig\"><span class=\"ds-mono\">41%</span><small>first-try</small></div><p>About <b>4 in 10</b> problems are accepted on your first submission.</p></div>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-outlook{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding:14px 20px;border-radius:8px;border:1px solid color-mix(in srgb,var(--tone) 55%,var(--line));background:color-mix(in srgb,var(--tone) 12%,var(--surface))} .ds-fig{display:flex;align-items:baseline;gap:6px;color:color-mix(in srgb,var(--tone) 70%,white)} .ds-fig .ds-mono{font-size:2.25rem;font-weight:600;line-height:1;letter-spacing:-.02em} .ds-fig small{font-size:13px;color:var(--dim)} .ds-outlook p{flex:1 1 380px;margin:0;font-size:16px}"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Slate surface panel with title and reading guide.",
+      "html": "<section class=\"ds-card\"><h2>Your latest 12 rated contests</h2><p class=\"ds-how\">Columns are contests. Read down a column to see one contest.</p></section>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px 20px 20px} .ds-card h2{margin:0;font-size:1.0625rem;font-weight:700;line-height:1.3} .ds-how{margin:4px 0 0;color:var(--dim);font-size:13.5px;max-width:78ch}"
+    },
+    {
+      "name": "Meteogram Cell Strip",
+      "kind": "custom",
+      "refersTo": "strip-cell",
+      "description": "A labelled strip of radar-ramp cells on the shared axis, values printed inside.",
+      "html": "<div class=\"ds-row\"><div class=\"ds-lab\"><b>Wasted submissions</b><span>rejected tries</span></div><div class=\"ds-cols\"><span class=\"ds-mono\" style=\"background:#7d9438;color:#f4f6e4\">3</span><span class=\"ds-mono\" style=\"background:#d0652e;color:#1f0c03\">7</span><span class=\"ds-mono\" style=\"background:#c2912c;color:#1d1405\">5</span><span class=\"ds-empty\">—</span></div></div>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-row{display:grid;grid-template-columns:188px minmax(0,1fr);border-top:1px solid var(--line);background:var(--surface)} .ds-lab{padding:12px 14px 12px 0;font-size:13px;color:var(--dim);display:flex;flex-direction:column;gap:1px} .ds-lab b{color:var(--text);font-size:14px} .ds-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px 0} .ds-cols span{display:flex;align-items:center;justify-content:center;min-height:40px;border-radius:4px;font-size:14px;font-weight:600} .ds-empty{color:var(--faint);border:1px dashed var(--line)}"
+    },
+    {
+      "name": "Radar Key",
+      "kind": "custom",
+      "refersTo": "radar-calm",
+      "description": "The printed key that must accompany any use of the five-step trouble ramp.",
+      "html": "<figure class=\"ds-key\"><figcaption>Wasted submissions colour</figcaption><div class=\"ds-bar\"><span style=\"background:#2f7a52;color:#e9f6ee\">0–1</span><span style=\"background:#7d9438;color:#f4f6e4\">2–3</span><span style=\"background:#c2912c;color:#1d1405\">4–5</span><span style=\"background:#d0652e;color:#1f0c03\">6–7</span><span style=\"background:#c23a40;color:#fff1f1\">8+</span></div><div class=\"ds-ends\"><span>few rejected tries</span><span>many</span></div></figure>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-key{margin:0;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:8px} .ds-key figcaption{font-size:13px;font-weight:700;margin-bottom:6px} .ds-bar{display:grid;grid-template-columns:repeat(5,1fr);border-radius:4px;overflow:hidden} .ds-bar span{height:22px;font:11px 'Atkinson Hyperlegible Mono',monospace;display:flex;align-items:center;justify-content:center} .ds-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--dim);margin-top:4px}"
+    },
+    {
+      "name": "Verdict Chips",
+      "kind": "chip",
+      "refersTo": "verdict-ok",
+      "description": "Abbreviated Codeforces verdicts, accepted green, failures red.",
+      "html": "<span class=\"ds-verdicts\"><abbr class=\"ds-v ds-fail\" title=\"Wrong answer\">WA</abbr><abbr class=\"ds-v ds-fail\" title=\"Time limit exceeded\">TLE</abbr><abbr class=\"ds-v ds-ok\" title=\"Accepted\">AC</abbr></span>",
+      "css": ":host{--ground:#0f1519;--surface:#151d23;--raised:#1b252d;--shell:#17232c;--line:#26343e;--line-strong:#3a4b58;--text:#e9eef2;--dim:#a3b2bd;--faint:#7d8e9a;--sun:#f2c14e;--sun-deep:#3a2f12;--sun-hover:#f7d27a;--sun-ink:#fbe3a8;--sky:#7cb8e6;--ease:cubic-bezier(0.16,1,0.3,1);font:15px/1.55 'Atkinson Hyperlegible Next','Segoe UI',system-ui,sans-serif;color:var(--text)} .ds-mono{font-family:'Atkinson Hyperlegible Mono',Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums} .ds-verdicts{display:inline-flex;gap:4px} .ds-v{text-decoration:none;font:600 11.5px 'Atkinson Hyperlegible Mono',monospace;padding:2px 6px;border-radius:4px;border:1px solid} .ds-ok{color:#7fd3a2;border-color:#2f6447;background:#14271d} .ds-fail{color:#ff9a94;border-color:#6b2c2f;background:#2a1517}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Forecast Bulletin",
+    "overview": "Every panel reads like a late-night weather bulletin for a programmer's contest habits. The answer comes first, in words: a panel question as the heading, a one-line guide on how to read it, then an outlook band carrying one large mono figure and the sentence that explains it. Only then come the charts, and they are meteogram strips: aligned rows that share one horizontal axis, each labelled in a fixed left column, read down a column to see one contest or one month.\n\nThe ground is a night-broadcast slate, quiet enough that colour only appears when it means something. Sunshine gold is the one accent and it carries no judgement: the primary series, the current tab, the focus ring, the headline figure. Judgement belongs to the radar ramp, five steps from green to red, and that ramp never appears without its printed key. The system refuses the KPI-card-plus-chart grid that every analytics dashboard ships, and it refuses the old mint-on-navy look it replaced.",
+    "keyCharacteristics": [
+      "Outlook sentence before every chart; no chart without a title question, labelled axis and reading guide.",
+      "Meteogram strips on one shared axis, with values printed on the marks rather than hidden in tooltips.",
+      "One sans for words, one mono for every figure, on 1px hairlines.",
+      "Flat slate surfaces, 8px panels, no glow.",
+      "A printed key for every colour that carries meaning."
+    ],
+    "rules": [
+      {
+        "name": "The Printed Key Rule",
+        "body": "The radar ramp is never drawn without its key (RadarKey) naming what green and red mean; a categorical colour is never shown without a swatch-and-label legend.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold Means Nothing Rule",
+        "body": "Sunshine gold marks attention and the primary series, never good or bad. Judgement is carried only by the radar ramp and the state text colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Source Rule",
+        "body": "Every colour lives in `lib/theme.ts` (mirrored as CSS variables in `index.css`); panels import, never invent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Words are Atkinson Next; figures are Atkinson Mono. A number in a sentence may stay sans and bold, but a number that is read as data is always mono and tabular.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Glow Rule",
+        "body": "No glows, no coloured shadows, no decorative gradients. The only gradients are the radar key's discrete steps, the loading shimmer, and functional hatching on unsolved contest segments.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open every panel with the question as Display, a Guide line, and an Outlook band carrying one mono figure before any chart.",
+      "**Do** align related series as meteogram strips on one shared axis with a 188px label column.",
+      "**Do** print the RadarKey wherever the five-step ramp (#2f7a52 to #c23a40) colours anything.",
+      "**Do** set every figure that is read as data in Atkinson Hyperlegible Mono with tabular numerals.",
+      "**Do** take cause colours from `causeColor(tag)` so a tag keeps its hue on every panel.",
+      "**Do** use gold-ink (#1d1405) for any text on Sunshine Gold.",
+      "**Do** separate with 1px hairlines (#26343e, strong #3a4b58) and keep panel corners at 8px."
+    ],
+    "donts": [
+      "**Don't** use gold to mean good or bad; judgement belongs to the radar ramp and state text colours.",
+      "**Don't** build KPI-card-plus-chart grids or ship a chart without a title question, labelled axis and reading guide.",
+      "**Don't** add shadows, glows or decorative gradients; the tooltip shadow is the only one.",
+      "**Don't** reintroduce mint-on-navy or a light theme; the dark slate world is pinned.",
+      "**Don't** add uppercase eyebrows or kicker labels above headings; the panel question is the opener.",
+      "**Don't** invent a hex in a panel; add it to `lib/theme.ts` first.",
+      "**Don't** rely on colour alone: every coloured cell prints its value and every hue has a labelled key."
+    ]
+  }
+}
